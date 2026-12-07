@@ -13,6 +13,7 @@ import { useScraps, toggleScrap } from '../lib/scrapStore'
 import { StageBadge, AllergyBadge, EmptyState, Skeleton } from '../components/ui'
 import { useMeta } from '../lib/meta'
 import { stageLabel } from '../data/constants'
+import { track } from '../lib/ga'
 
 const PENDING_SCRAP = 'aibap.pendingScrap'
 const CAT_EMOJI: Record<string, string> = { 미음: '🍚', '죽·진밥': '🥣', 진밥: '🥣', 죽: '🥣', '국·탕': '🍲', 큐브: '🧊', 반찬: '🥕', 간식: '🍠', 특식: '🐟' }
@@ -33,7 +34,7 @@ export default function RecipeDetail() {
   useEffect(() => {
     let alive = true
     setRecipe(undefined)
-    getRecipe(slug).then((r) => { if (!alive) return; setRecipe(r); if (r) incrementView(r.id) })
+    getRecipe(slug).then((r) => { if (!alive) return; setRecipe(r); if (r) { incrementView(r.id); track('view_item', { item_id: r.slug, item_name: r.title, item_category: r.monthStage }) } })
     return () => { alive = false }
   }, [slug])
 
@@ -97,12 +98,12 @@ export default function RecipeDetail() {
   const conflicts = (() => { const ex = expandAllergens(child?.allergies ?? []); return r.allergenFlags.filter((a) => ex.includes(a)) })() // implies 확장 [S4]
   const hasCoupang = r.ingredients.some((i) => i.coupangUrl)
   const onScrap = () => {
-    if (!session) { sessionStorage.setItem(PENDING_SCRAP, r.slug); return nav(`/login?returnTo=/recipe/${r.slug}`) }
+    if (!session) { sessionStorage.setItem(PENDING_SCRAP, r.slug); track('login_prompt', { reason: 'scrap' }); return nav(`/login?returnTo=/recipe/${r.slug}`) }
     toggleScrap(r.slug)
   }
   // [R2-D5] 식단 담기 — 회원+아이 등록 게이트
   const onAddMeal = () => {
-    if (!session) return nav(`/login?returnTo=/recipe/${r.slug}`)
+    if (!session) { track('login_prompt', { reason: 'meal_plan' }); return nav(`/login?returnTo=/recipe/${r.slug}`) }
     if (!child) return nav(`/onboarding?returnTo=/recipe/${r.slug}`)
     setShowMeal(true)
   }
@@ -135,7 +136,7 @@ export default function RecipeDetail() {
             {ing.name} {ing.amount && <span style={{ color: 'var(--text-faint)', fontSize: 13 }}>· {ing.amount}</span>}
           </span>
           {ing.coupangUrl && (
-            <a className="chip warm" href={ing.coupangUrl} target="_blank" rel="nofollow noopener noreferrer" style={{ height: 30 }}><ShoppingCart size={13} /> 구매</a>
+            <a className="chip warm" href={ing.coupangUrl} target="_blank" rel="nofollow noopener noreferrer" style={{ height: 30 }} onClick={() => track('coupang_click', { item_name: ing.name, link_type: 'partner', placement: 'recipe', recipe: r.slug })}><ShoppingCart size={13} /> 구매</a>
           )}
         </div>
       ))}

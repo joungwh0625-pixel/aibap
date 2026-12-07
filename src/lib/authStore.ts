@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { supabase } from './supabase'
+import { track } from './ga'
 
 // 실 Supabase 인증 [연동]. 동기 캐시를 onAuthStateChange로 갱신 + 초기화 완료 게이트(authReady).
 export interface Session {
@@ -37,11 +38,13 @@ export async function signUpEmail(email: string, password: string, name?: string
   const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { display_name: name, consent_version: '2026-07-16' } } })
   if (error) return { error: translateAuthError(error.message) }
   // 이메일 확인 ON 환경: 세션 없이 성공 → 로그인 완료 아님 [G1-C8]
+  track('sign_up', { method: 'email' }) // 메일 확인을 기다리는 경우에도 가입 자체는 된 것
   if (!data.session) return { needsConfirm: true }
   return {}
 }
 export async function signInEmail(email: string, password: string): Promise<AuthResult> {
   const { error } = await supabase.auth.signInWithPassword({ email, password })
+  if (!error) track('login', { method: 'email' })
   return error ? { error: translateAuthError(error.message) } : {}
 }
 export async function signOut() { await supabase.auth.signOut() }

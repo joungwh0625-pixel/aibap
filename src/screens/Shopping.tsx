@@ -8,6 +8,7 @@ import { weekStartOf, weekLabel } from '../lib/week'
 import { getShoppingList, type ShopItem } from '../lib/mealPlan'
 import { AffiliateNote, EmptyState, Skeleton } from '../components/ui'
 import { useMeta } from '../lib/meta'
+import { track } from '../lib/ga'
 
 const coupangSearch = (name: string) => `https://www.coupang.com/np/search?component=&q=${encodeURIComponent(name)}`
 
@@ -88,9 +89,9 @@ export default function Shopping() {
                   <span style={{ display: 'block', fontSize: 12, color: 'var(--text-faint)', marginTop: 2 }}>{it.count}회 사용 예정{it.amounts.length ? ` · 회당 ${it.amounts.join(', ')}` : ''}</span>
                 </span>
                 {it.coupangUrl ? (
-                  <a className="chip warm" href={it.coupangUrl} target="_blank" rel="nofollow noopener noreferrer" style={{ height: 36 }}><ShoppingCart size={14} /> 구매</a>
+                  <a className="chip warm" href={it.coupangUrl} target="_blank" rel="nofollow noopener noreferrer" style={{ height: 36 }} onClick={() => track('coupang_click', { item_name: it.name, link_type: 'partner', placement: 'shopping' })}><ShoppingCart size={14} /> 구매</a>
                 ) : (
-                  <a className="chip" href={coupangSearch(it.name)} target="_blank" rel="nofollow noopener noreferrer" style={{ height: 36 }}><SearchIcon size={14} /> 검색</a>
+                  <a className="chip" href={coupangSearch(it.name)} target="_blank" rel="nofollow noopener noreferrer" style={{ height: 36 }} onClick={() => track('coupang_click', { item_name: it.name, link_type: 'search', placement: 'shopping' })}><SearchIcon size={14} /> 검색</a>
                 )}
               </div>
             )

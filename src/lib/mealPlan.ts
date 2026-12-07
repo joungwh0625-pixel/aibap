@@ -72,11 +72,12 @@ export async function addToSlot(childId: string, date: string, meal: MealType, r
   const { error } = await supabase.from('meal_plan_items')
     .insert({ user_id: uid, child_id: childId, date, meal_type: meal, recipe_id: recipeId })
   if (error) {
-    if (error.code === '23505') return { ok: true } // 이미 담김
+    if (error.code === '23505') return { ok: true } // 이미 담김(새로 담은 것이 아니라 세지 않는다)
     console.error('[mealPlan.addToSlot]', error.message)
     // errcode로 판별(메시지 문자열 의존 금지 [G0 #4]) — 23514 = 슬롯 상한 트리거
     return { ok: false, error: error.code === '23514' ? '한 끼에는 레시피를 8개까지 담을 수 있어요' : '담기에 실패했어요' }
   }
+  track('add_to_meal_plan', { item_id: recipeId, meal_type: meal })
   return { ok: true }
 }
 
@@ -180,6 +181,7 @@ export async function autoFillWeek(childId: string, weekStart: string, stage: Mo
 
 // ── 초기 식단표 생성기 [토핑 v2 — 베이스+NEW큐브+곁들임큐브, 7/19] ──────────────────
 import { ROADMAP_RECIPE, GRAIN_KEYS } from '../data/roadmapRecipeMap'
+import { track } from './ga'
 
 const dayShift = (iso: string, n: number) => { const d = new Date(iso + 'T00:00:00'); d.setDate(d.getDate() + n); return ymd(d) }
 const daysBetween = (a: string, b: string) => Math.round((new Date(b + 'T00:00:00').getTime() - new Date(a + 'T00:00:00').getTime()) / 86400000)

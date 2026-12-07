@@ -5,6 +5,7 @@ import type { Recipe } from '../data/types'
 import { searchRecipes, getRecentSearches, pushRecentSearch, clearRecentSearches, POPULAR_TERMS, getPopularTerms, recordSearch } from '../lib/db'
 import { ListRow } from '../components/RecipeCards'
 import { EmptyState } from '../components/ui'
+import { track } from '../lib/ga'
 
 export default function Search() {
   const nav = useNavigate()
@@ -23,6 +24,7 @@ export default function Search() {
     if (!t) { setResults(null); return }
     pushRecentSearch(t)
     recordSearch(t) // 인기 집계용(익명 term만) [R4c]
+    track('search', { search_term: t.slice(0, 60) })
     setRecent(getRecentSearches())
     const res = await searchRecipes(t)
     if (my === gen.current) setResults(res)

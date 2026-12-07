@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { track } from '../../lib/ga'
 import { Link, useNavigate } from 'react-router-dom'
 import { Ruler, ChevronLeft, Calculator, FlaskConical, CalendarDays, AlertTriangle } from 'lucide-react'
 import { useChild } from '../../lib/childStore'
@@ -53,6 +54,9 @@ export default function GrowthCalculator() {
   const rWt = ready && wtNum ? growthPercentile('weight', sex, ageDays, wtNum) : null
   const rLen = ready && lenNum ? growthPercentile('length', sex, ageDays, lenNum) : null
   const sexLabel = sex === 'boy' ? '남아' : '여아'
+  // 결과가 처음 나왔을 때 한 번만 센다. 키·몸무게·생일은 보내지 않는다
+  const tracked = useRef(false)
+  useEffect(() => { if ((rWt || rLen) && !tracked.current) { tracked.current = true; track('tool_calculate', { tool_name: 'growth_percentile', from_profile: !!(child && !manual) }) } }, [!!(rWt || rLen)]) // eslint-disable-line
 
   // 전월령 중앙값 표 — 입력 전에도 상시 렌더 [G0 D8·5a]
   const medianRows = useMemo(() => Array.from({ length: 25 }, (_, mo) => {

@@ -5,6 +5,7 @@ import { refreshChild } from './childStore'
 import { todayISO } from './week'
 import { roadmapFood } from '../data/allergyRoadmap'
 import type { Allergen } from '../data/types'
+import { track } from './ga'
 
 // 알러지 도입 로드맵 상태 [R2-D12]. DB=child_food_status, 커리큘럼=정적 카탈로그.
 export type FoodStatus = 'testing' | 'safe' | 'allergic'
@@ -73,6 +74,7 @@ export async function startTest(childId: string, foodKey: string): Promise<{ err
     console.error('[roadmap.startTest]', error.message)
     return { error: '테스트 시작에 실패했어요.' }
   }
+  track('allergy_test_start', { food_key: foodKey })
   await loadRoadmap(childId)
   return {}
 }

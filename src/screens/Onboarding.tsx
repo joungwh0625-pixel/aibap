@@ -3,6 +3,7 @@ import { useNavigate, useSearchParams, useLocation, Navigate } from 'react-route
 import type { Allergen } from '../data/types'
 import { useAllergens, allergenGroups } from '../lib/allergens'
 import { setChild, addChild, useChild } from '../lib/childStore'
+import { track } from '../lib/ga'
 import { useAuth, useAuthReady } from '../lib/authStore'
 import { monthsFromBirth, kstToday } from '../lib/monthStage'
 
@@ -69,6 +70,8 @@ export default function Onboarding() {
     } else {
       await setChild({ name: name.trim() || undefined, birthDate: birth, allergies })
     }
+    // 아이의 이름·생일은 보내지 않는다. 알러지를 골랐는지만 개수로 남긴다
+    track('child_profile_complete', { mode: addMode ? 'add' : 'first', allergy_count: allergies.length })
     nav(returnTo, { replace: true }) // [G1b-중] 가입→온보딩 후 요청했던 곳으로 복귀
   }
   const skip = () => nav(returnTo, { replace: true })

@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { track } from '../../lib/ga'
 import { Link, useNavigate } from 'react-router-dom'
 import { Calculator, FlaskConical, CalendarDays, ChevronRight, ChevronDown, ChevronLeft, Check } from 'lucide-react'
 import type { MonthStage, Recipe } from '../../data/types'
@@ -56,6 +57,10 @@ export default function StageCalculator() {
     const months = monthsFromBirth(birthISO, now)
     return { birth, months, stage: stageOf(birthISO, now), preStart: months < 4 } as const
   }, [birthISO, now])
+
+  // 결과가 처음 나왔을 때 한 번만 센다(값을 고칠 때마다 세지 않는다). 생일은 보내지 않는다
+  const tracked = useRef(false)
+  useEffect(() => { if (r && !('error' in r) && !tracked.current) { tracked.current = true; track('tool_calculate', { tool_name: 'baby_food_stage', from_profile: !!(child && !manual) }) } }, [r]) // eslint-disable-line
 
   const [open, setOpen] = useState<MonthStage | null>(null)
   useEffect(() => { if (r && !('error' in r)) setOpen(r.preStart ? 'early' : r.stage) }, [r && !('error' in r) ? r.stage : null])

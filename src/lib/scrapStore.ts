@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import { supabase } from './supabase'
 import { getUserId } from './authStore'
+import { track } from './ga'
 
 // 로그인=scraps(recipe_id), 앱은 slug. 로컬버퍼+pending 스크랩을 로그인 시 DB 승계 [D9].
 const KEY = 'aibap.scraps.local'
@@ -64,7 +65,7 @@ export async function toggleScrap(slug: string): Promise<boolean> {
   gen++                                                    // 진행중 loadForUser 무효화(stale 덮어쓰기 방지) [G1d race]
   scraps = has ? scraps.filter((s) => s !== slug) : [slug, ...scraps] // 낙관적
   emit()
-  if (!uid) { writeLocal(scraps); return !has }
+  if (!uid) { writeLocal(scraps); if (!has) track('add_to_wishlist', { item_id: slug, logged_in: false }); return !has }
   const id = await slugToId(slug)
   if (!id) { scraps = prev; emit(); return has }         // 롤백
   const res = has
@@ -73,6 +74,7 @@ export async function toggleScrap(slug: string): Promise<boolean> {
   if (res.error && res.error.code !== '23505') {         // 실패 → 롤백+비침묵 [C5]
     scraps = prev; emit(); console.error('[scrapStore.toggle]', res.error.message); return has
   }
+  if (!has) track('add_to_wishlist', { item_id: slug, logged_in: true })
   return !has
 }
 
