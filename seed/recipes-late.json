@@ -1,0 +1,767 @@
+[
+  {
+    "slug": "baby-cheese-soft-rice",
+    "title": "아기치즈 애호박 진밥",
+    "monthStage": "late",
+    "category": "죽·진밥",
+    "mainIngredient": "유제품",
+    "servings": "3회분",
+    "cookMinutes": 30,
+    "difficulty": 1,
+    "summary": "돌 전 첫 치즈 도전에 좋은 고소한 진밥. 처음 먹일 땐 한두 숟갈 소량으로 시작해 3일간 피부와 변 상태를 살펴보세요.",
+    "ingredients": [
+      {
+        "name": "쌀",
+        "amount": "40g"
+      },
+      {
+        "name": "물",
+        "amount": "120ml"
+      },
+      {
+        "name": "아기치즈",
+        "amount": "18g"
+      },
+      {
+        "name": "애호박",
+        "amount": "20g"
+      }
+    ],
+    "steps": [
+      "쌀은 30분 이상 불린 뒤 물 120ml를 부어 3배 진밥으로 짓는다.",
+      "애호박은 껍질을 벗기고 5mm 크기로 잘게 썰어 부드러워질 때까지 찐다.",
+      "진밥이 다 되면 뜨거울 때 아기치즈를 올려 저어가며 녹인다.",
+      "찐 애호박을 섞고 한 김 식혀 잇몸으로 으깰 수 있는 무른 덩어리 상태인지 확인한다.",
+      "치즈가 처음이라면 첫날은 한두 숟갈만 먹이고 3일간 새 재료를 더하지 않고 반응을 관찰한다."
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  {
+    "slug": "plain-yogurt-fruit-mix",
+    "title": "플레인요거트 과일무침",
+    "monthStage": "late",
+    "category": "간식",
+    "mainIngredient": "유제품",
+    "servings": "1회분",
+    "cookMinutes": 10,
+    "difficulty": 1,
+    "summary": "무가당 요거트에 무른 과일을 섞은 간식. 요거트가 처음이면 소량부터 시작해 3일간 반응을 지켜보세요.",
+    "ingredients": [
+      {
+        "name": "무가당 플레인요거트",
+        "amount": "80g"
+      },
+      {
+        "name": "바나나",
+        "amount": "30g"
+      },
+      {
+        "name": "사과",
+        "amount": "20g"
+      }
+    ],
+    "steps": [
+      "사과는 껍질과 씨를 제거하고 잘게 썰어 부드러워질 때까지 5분 정도 찐 뒤 식힌다.",
+      "바나나는 잘 익은 것으로 골라 5mm 크기로 잘게 썬다.",
+      "무가당 플레인요거트에 준비한 과일을 넣고 가볍게 버무린다.",
+      "포도를 곁들이고 싶다면 질식 위험이 있으므로 반드시 껍질을 벗겨 세로로 4등분한 뒤 잘게 썰어 넣는다.",
+      "요거트가 처음이라면 한두 숟갈 소량만 먹이고 3일간 두드러기·설사 여부를 관찰한다."
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  {
+    "slug": "shrimp-veggie-soft-rice",
+    "title": "새우 애호박 진밥",
+    "monthStage": "late",
+    "category": "죽·진밥",
+    "mainIngredient": "해산물",
+    "servings": "3회분",
+    "cookMinutes": 35,
+    "difficulty": 2,
+    "summary": "탱글한 새우살을 곱게 다져 넣은 첫 새우 진밥. 새우는 알레르기 확인이 필요한 재료라 소량으로 시작해 3일간 관찰해요.",
+    "ingredients": [
+      {
+        "name": "쌀",
+        "amount": "40g"
+      },
+      {
+        "name": "물",
+        "amount": "130ml"
+      },
+      {
+        "name": "생새우살",
+        "amount": "20g"
+      },
+      {
+        "name": "애호박",
+        "amount": "20g"
+      },
+      {
+        "name": "당근",
+        "amount": "10g"
+      }
+    ],
+    "steps": [
+      "생새우살은 등 쪽 내장을 제거하고 끓는 물에 완전히 익힌 뒤 3~4mm 크기로 곱게 다진다.",
+      "애호박과 당근은 껍질을 벗겨 잘게 다진다.",
+      "불린 쌀에 물 130ml를 붓고 다진 당근을 넣어 진밥을 짓기 시작한다.",
+      "밥이 거의 다 되면 다진 새우살과 애호박을 넣고 뜸을 들여 속까지 완전히 익힌다.",
+      "새우가 처음이라면 첫날은 한두 숟갈만 먹이고 3일간 입 주변 발진이나 구토 여부를 살핀다."
+    ],
+    "allergens": [
+      "shrimp"
+    ]
+  },
+  {
+    "slug": "crab-veggie-porridge",
+    "title": "게살 브로콜리 죽",
+    "monthStage": "late",
+    "category": "죽·진밥",
+    "mainIngredient": "해산물",
+    "servings": "2회분",
+    "cookMinutes": 30,
+    "difficulty": 2,
+    "summary": "담백한 게 속살을 잘게 찢어 넣은 부드러운 죽. 게는 첫 도전 재료이니 소량만 맛보게 하고 3일간 반응을 확인하세요.",
+    "ingredients": [
+      {
+        "name": "쌀",
+        "amount": "30g"
+      },
+      {
+        "name": "물",
+        "amount": "150ml"
+      },
+      {
+        "name": "게살",
+        "amount": "15g"
+      },
+      {
+        "name": "브로콜리",
+        "amount": "15g"
+      }
+    ],
+    "steps": [
+      "게는 쪄서 흰 속살만 발라내고 연골과 껍데기 조각이 없는지 손으로 꼼꼼히 확인한 뒤 잘게 찢는다.",
+      "브로콜리는 꽃 부분만 데쳐 잘게 다진다.",
+      "불린 쌀에 물 150ml를 붓고 중불에서 저어가며 죽을 끓인다.",
+      "쌀알이 푹 퍼지면 게살과 브로콜리를 넣고 5분 더 끓여 완전히 익힌다.",
+      "게가 처음이라면 첫날은 한두 숟갈 소량만 먹이고 3일간 새 재료 없이 반응을 지켜본다."
+    ],
+    "allergens": [
+      "crab"
+    ]
+  },
+  {
+    "slug": "squid-soft-stirfry",
+    "title": "오징어 채소 무른볶음",
+    "monthStage": "late",
+    "category": "반찬",
+    "mainIngredient": "해산물",
+    "servings": "2회분",
+    "cookMinutes": 20,
+    "difficulty": 2,
+    "summary": "질긴 오징어를 곱게 다져 물볶음으로 부드럽게 만든 반찬. 오징어 첫 도전은 소량부터, 3일간 관찰이 안심이에요.",
+    "ingredients": [
+      {
+        "name": "오징어 몸통",
+        "amount": "30g"
+      },
+      {
+        "name": "애호박",
+        "amount": "20g"
+      },
+      {
+        "name": "양파",
+        "amount": "10g"
+      },
+      {
+        "name": "물",
+        "amount": "30ml"
+      }
+    ],
+    "steps": [
+      "오징어 몸통은 껍질을 벗기고 끓는 물에 데친 뒤 아기가 씹기 쉽도록 2~3mm로 아주 곱게 다진다.",
+      "애호박과 양파도 같은 크기로 잘게 다진다.",
+      "달군 팬에 물 30ml를 두르고 양파와 애호박을 넣어 무를 때까지 물볶음한다.",
+      "다진 오징어를 넣고 속까지 완전히 익도록 3분 이상 더 볶는다.",
+      "한 김 식혀 진밥에 곁들이고, 오징어가 처음이라면 한두 숟갈만 먹인 뒤 3일간 반응을 살핀다."
+    ],
+    "allergens": [
+      "squid"
+    ]
+  },
+  {
+    "slug": "clam-porridge",
+    "title": "바지락 애호박 죽",
+    "monthStage": "late",
+    "category": "죽·진밥",
+    "mainIngredient": "해산물",
+    "servings": "2회분",
+    "cookMinutes": 35,
+    "difficulty": 2,
+    "summary": "해감한 바지락 살만 곱게 다져 넣은 감칠맛 죽. 조개류 첫 시도는 소량으로 시작해 3일간 지켜보세요.",
+    "ingredients": [
+      {
+        "name": "바지락",
+        "amount": "60g"
+      },
+      {
+        "name": "쌀",
+        "amount": "30g"
+      },
+      {
+        "name": "물",
+        "amount": "150ml"
+      },
+      {
+        "name": "애호박",
+        "amount": "15g"
+      }
+    ],
+    "steps": [
+      "바지락은 충분히 해감된 것을 준비해 흐르는 물에 껍데기를 문질러 씻는다.",
+      "끓는 물에 바지락을 삶아 입이 벌어지면 살만 발라내고, 모래나 껍데기 조각이 없는지 확인해 곱게 다진다. 삶은 물은 염분이 있어 쓰지 않는다.",
+      "불린 쌀에 새 물 150ml를 붓고 잘게 다진 애호박과 함께 죽을 끓인다.",
+      "쌀알이 푹 퍼지면 다진 바지락살을 넣고 5분 더 끓인다.",
+      "조개가 처음이라면 첫날은 한두 숟갈만 먹이고 3일간 발진·구토 여부를 관찰한다."
+    ],
+    "allergens": [
+      "shellfish"
+    ]
+  },
+  {
+    "slug": "tomato-soft-side",
+    "title": "토마토 애호박 무른볶음",
+    "monthStage": "late",
+    "category": "반찬",
+    "mainIngredient": "채소",
+    "servings": "2회분",
+    "cookMinutes": 15,
+    "difficulty": 1,
+    "summary": "껍질과 씨를 제거한 토마토로 만든 새콤 부드러운 반찬. 토마토가 처음이면 소량으로 시작해 3일간 입 주변 반응을 살펴요.",
+    "ingredients": [
+      {
+        "name": "토마토",
+        "amount": "60g"
+      },
+      {
+        "name": "애호박",
+        "amount": "20g"
+      },
+      {
+        "name": "물",
+        "amount": "20ml"
+      }
+    ],
+    "steps": [
+      "토마토는 밑면에 열십자 칼집을 내고 끓는 물에 30초 데친 뒤 껍질과 씨를 제거한다.",
+      "방울토마토로 만들 경우 질식 위험이 있으므로 반드시 4등분한 뒤 껍질을 벗겨 사용한다.",
+      "손질한 토마토와 껍질 벗긴 애호박을 5mm 크기로 잘게 썬다.",
+      "팬에 물 20ml와 애호박을 넣어 무르게 볶다가 토마토를 넣고 뭉근해질 때까지 익힌다.",
+      "토마토가 처음이라면 한두 숟갈 소량만 곁들이고 3일간 입 주변 붉어짐을 관찰한다."
+    ],
+    "allergens": [
+      "tomato"
+    ]
+  },
+  {
+    "slug": "peach-puree",
+    "title": "복숭아 퓨레",
+    "monthStage": "late",
+    "category": "간식",
+    "mainIngredient": "과일",
+    "servings": "2회분",
+    "cookMinutes": 10,
+    "difficulty": 1,
+    "summary": "잘 익은 복숭아를 살짝 쪄 으깬 달콤한 간식. 복숭아는 알레르기 확인 재료라 첫날은 소량만, 3일간 관찰하세요.",
+    "ingredients": [
+      {
+        "name": "복숭아",
+        "amount": "100g"
+      },
+      {
+        "name": "물",
+        "amount": "20ml"
+      }
+    ],
+    "steps": [
+      "잘 익은 복숭아를 골라 껍질을 벗기고 씨를 제거한다.",
+      "과육을 잘게 썰어 김이 오른 찜기에 3~5분 쪄서 부드럽게 만든다.",
+      "포크로 으깨되 후기 아기가 잇몸으로 오물거릴 수 있게 작은 알갱이는 살려 둔다.",
+      "그대로 간식으로 주거나, 진밥 위에 얹어 과일 토핑으로 활용해도 좋습니다.",
+      "복숭아가 처음이라면 한두 숟갈만 먹이고 3일간 두드러기·가려움 반응을 살핀다."
+    ],
+    "allergens": [
+      "peach"
+    ]
+  },
+  {
+    "slug": "pork-veggie-soft-rice",
+    "title": "돼지고기 채소 진밥",
+    "monthStage": "late",
+    "category": "죽·진밥",
+    "mainIngredient": "고기",
+    "servings": "3회분",
+    "cookMinutes": 35,
+    "difficulty": 2,
+    "summary": "기름기 적은 안심으로 만든 첫 돼지고기 진밥. 돼지고기가 처음이면 소량으로 시작해 3일간 반응을 확인하세요.",
+    "ingredients": [
+      {
+        "name": "쌀",
+        "amount": "40g"
+      },
+      {
+        "name": "물",
+        "amount": "130ml"
+      },
+      {
+        "name": "다진 돼지고기 안심",
+        "amount": "20g"
+      },
+      {
+        "name": "양파",
+        "amount": "10g"
+      },
+      {
+        "name": "당근",
+        "amount": "10g"
+      }
+    ],
+    "steps": [
+      "돼지고기는 기름기가 적은 안심 부위를 골라 곱게 다지고, 찬물에 10분 담가 핏물을 뺀다.",
+      "양파와 당근은 껍질을 벗겨 잘게 다진다.",
+      "불린 쌀에 물 130ml를 붓고 당근을 넣어 진밥을 짓는다.",
+      "밥이 끓어오르면 다진 돼지고기와 양파를 넣고 고기 속까지 분홍빛이 남지 않도록 완전히 익힌다.",
+      "돼지고기가 처음이라면 첫날은 한두 숟갈만 먹이고 3일간 새 재료 없이 관찰한다."
+    ],
+    "allergens": [
+      "pork"
+    ]
+  },
+  {
+    "slug": "beef-zucchini-soft-rice",
+    "title": "소고기 애호박 진밥",
+    "monthStage": "late",
+    "category": "죽·진밥",
+    "mainIngredient": "소고기",
+    "servings": "3회분",
+    "cookMinutes": 30,
+    "difficulty": 1,
+    "summary": "철분이 풍부한 소고기와 부드러운 애호박을 넣은 후기 기본 진밥이에요.",
+    "ingredients": [
+      {
+        "name": "쌀",
+        "amount": "40g"
+      },
+      {
+        "name": "물",
+        "amount": "120ml"
+      },
+      {
+        "name": "다진 소고기",
+        "amount": "25g"
+      },
+      {
+        "name": "애호박",
+        "amount": "20g"
+      }
+    ],
+    "steps": [
+      "다진 소고기는 찬물에 10분 담가 핏물을 뺀 뒤 체에 밭쳐 물기를 제거한다.",
+      "애호박은 껍질을 벗기고 5mm 크기로 잘게 썬다.",
+      "불린 쌀에 물 120ml를 붓고 소고기를 넣어 진밥을 짓는다.",
+      "밥이 거의 다 되면 애호박을 넣고 뜸을 들여 잇몸으로 으깰 수 있는 무른 덩어리 상태로 완성한다."
+    ],
+    "allergens": [
+      "beef"
+    ]
+  },
+  {
+    "slug": "beef-radish-soft-rice",
+    "title": "소고기 무 진밥",
+    "monthStage": "late",
+    "category": "죽·진밥",
+    "mainIngredient": "소고기",
+    "servings": "3회분",
+    "cookMinutes": 35,
+    "difficulty": 1,
+    "summary": "푹 익힌 무의 은은한 단맛이 소고기와 잘 어울리는 소화 편한 진밥이에요.",
+    "ingredients": [
+      {
+        "name": "쌀",
+        "amount": "40g"
+      },
+      {
+        "name": "물",
+        "amount": "130ml"
+      },
+      {
+        "name": "다진 소고기",
+        "amount": "25g"
+      },
+      {
+        "name": "무",
+        "amount": "25g"
+      }
+    ],
+    "steps": [
+      "무는 껍질을 두껍게 벗기고 4~5mm 크기로 잘게 썬다.",
+      "다진 소고기는 핏물을 빼고 체에 밭친다.",
+      "불린 쌀에 물 130ml를 붓고 무와 소고기를 함께 넣어 진밥을 짓는다.",
+      "무가 투명하게 푹 익어 숟가락으로 쉽게 으깨지면 불을 끄고 뜸을 들인다."
+    ],
+    "allergens": [
+      "beef"
+    ]
+  },
+  {
+    "slug": "chicken-pumpkin-soft-rice",
+    "title": "닭고기 단호박 진밥",
+    "monthStage": "late",
+    "category": "죽·진밥",
+    "mainIngredient": "닭고기",
+    "servings": "3회분",
+    "cookMinutes": 35,
+    "difficulty": 1,
+    "summary": "달큰한 단호박과 담백한 닭안심이 어우러진 한 그릇 진밥이에요.",
+    "ingredients": [
+      {
+        "name": "쌀",
+        "amount": "40g"
+      },
+      {
+        "name": "물",
+        "amount": "130ml"
+      },
+      {
+        "name": "닭안심",
+        "amount": "25g"
+      },
+      {
+        "name": "단호박",
+        "amount": "25g"
+      }
+    ],
+    "steps": [
+      "닭안심은 힘줄을 제거하고 끓는 물에 완전히 익힌 뒤 잘게 찢어 다진다.",
+      "단호박은 껍질과 씨를 제거하고 쪄서 5mm 크기로 잘게 썬다.",
+      "불린 쌀에 물 130ml를 붓고 진밥을 짓는다.",
+      "밥이 다 되면 닭고기와 단호박을 섞고 뜸을 들여 무른 덩어리 질감으로 완성한다."
+    ],
+    "allergens": [
+      "chicken"
+    ]
+  },
+  {
+    "slug": "chicken-broccoli-soft-rice",
+    "title": "닭고기 브로콜리 진밥",
+    "monthStage": "late",
+    "category": "죽·진밥",
+    "mainIngredient": "닭고기",
+    "servings": "3회분",
+    "cookMinutes": 30,
+    "difficulty": 1,
+    "summary": "부드러운 닭안심과 데친 브로콜리를 넣어 씹는 연습하기 좋은 진밥이에요.",
+    "ingredients": [
+      {
+        "name": "쌀",
+        "amount": "40g"
+      },
+      {
+        "name": "물",
+        "amount": "120ml"
+      },
+      {
+        "name": "닭안심",
+        "amount": "25g"
+      },
+      {
+        "name": "브로콜리",
+        "amount": "20g"
+      }
+    ],
+    "steps": [
+      "닭안심은 힘줄을 제거하고 푹 삶아 결대로 찢은 뒤 잘게 다진다.",
+      "브로콜리는 꽃 부분만 부드럽게 데쳐 잘게 다진다.",
+      "불린 쌀에 물 120ml를 붓고 닭고기를 넣어 진밥을 짓는다.",
+      "밥이 거의 다 되면 브로콜리를 넣고 뜸을 들여 완성한다."
+    ],
+    "allergens": [
+      "chicken"
+    ]
+  },
+  {
+    "slug": "zucchini-veggie-pancake",
+    "title": "애호박 채소전",
+    "monthStage": "late",
+    "category": "반찬",
+    "mainIngredient": "채소",
+    "servings": "2회분",
+    "cookMinutes": 20,
+    "difficulty": 2,
+    "summary": "잘게 채 썬 채소를 넣어 부드럽게 부친 무염 채소전. 손에 쥐고 먹는 연습에도 좋아요.",
+    "ingredients": [
+      {
+        "name": "애호박",
+        "amount": "50g"
+      },
+      {
+        "name": "당근",
+        "amount": "10g"
+      },
+      {
+        "name": "밀가루",
+        "amount": "15g"
+      },
+      {
+        "name": "달걀",
+        "amount": "30g"
+      },
+      {
+        "name": "식용유",
+        "amount": "5ml"
+      }
+    ],
+    "steps": [
+      "애호박과 당근은 껍질을 벗기고 아주 가늘게 채 썰거나 잘게 다진다.",
+      "볼에 채소와 밀가루, 달걀을 넣고 간 없이 고루 섞는다.",
+      "약불로 달군 팬에 식용유를 얇게 두르고 반죽을 아기 한입 크기로 도톰하게 올린다.",
+      "속의 달걀까지 완전히 익도록 뚜껑을 덮고 앞뒤로 3분씩 부친다.",
+      "한 김 식혀 잇몸으로 으깨지는 부드러운 상태인지 확인한 뒤 준다."
+    ],
+    "allergens": [
+      "wheat",
+      "egg"
+    ]
+  },
+  {
+    "slug": "spinach-tofu-muchim",
+    "title": "시금치 두부무침",
+    "monthStage": "late",
+    "category": "반찬",
+    "mainIngredient": "두부·콩",
+    "servings": "2회분",
+    "cookMinutes": 15,
+    "difficulty": 1,
+    "summary": "데친 시금치와 으깬 두부를 버무린 부드러운 무염 반찬이에요.",
+    "ingredients": [
+      {
+        "name": "시금치",
+        "amount": "40g"
+      },
+      {
+        "name": "두부",
+        "amount": "50g"
+      }
+    ],
+    "steps": [
+      "시금치는 여린 잎만 골라 끓는 물에 부드럽게 데친 뒤 찬물에 헹궈 물기를 짜고 잘게 다진다.",
+      "두부는 끓는 물에 2분 데쳐 체에 밭치고 뜨거울 때 포크로 곱게 으깬다.",
+      "다진 시금치와 으깬 두부를 고루 버무린다.",
+      "간을 하지 않고 그대로 진밥에 곁들여 낸다."
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "slug": "broccoli-potato-mash",
+    "title": "브로콜리 감자무침",
+    "monthStage": "late",
+    "category": "반찬",
+    "mainIngredient": "고구마·감자",
+    "servings": "2회분",
+    "cookMinutes": 25,
+    "difficulty": 1,
+    "summary": "포슬포슬한 감자에 브로콜리를 섞은 부드러운 채소 반찬이에요.",
+    "ingredients": [
+      {
+        "name": "감자",
+        "amount": "80g"
+      },
+      {
+        "name": "브로콜리",
+        "amount": "30g"
+      },
+      {
+        "name": "물",
+        "amount": "20ml"
+      }
+    ],
+    "steps": [
+      "감자는 껍질을 벗기고 큼직하게 썰어 푹 찐 뒤 뜨거울 때 포크로 으깬다.",
+      "브로콜리는 꽃 부분만 부드럽게 데쳐 잘게 다진다.",
+      "으깬 감자에 브로콜리를 넣고 물 20ml를 조금씩 더해 촉촉하고 무른 질감으로 섞는다.",
+      "아기 한입 크기로 덜어 진밥에 곁들여 낸다."
+    ],
+    "allergens": []
+  },
+  {
+    "slug": "banana-pancake-fingers",
+    "title": "바나나 팬케이크",
+    "monthStage": "late",
+    "category": "간식",
+    "mainIngredient": "과일",
+    "servings": "2회분",
+    "cookMinutes": 15,
+    "difficulty": 2,
+    "summary": "따로 단맛을 더하지 않고 바나나의 단맛만으로 만든 핑거푸드 팬케이크. 손에 쥐고 먹는 연습에 좋아요.",
+    "ingredients": [
+      {
+        "name": "바나나",
+        "amount": "60g"
+      },
+      {
+        "name": "밀가루",
+        "amount": "20g"
+      },
+      {
+        "name": "달걀",
+        "amount": "50g"
+      },
+      {
+        "name": "식용유",
+        "amount": "5ml"
+      }
+    ],
+    "steps": [
+      "잘 익은 바나나를 포크로 곱게 으깬다.",
+      "으깬 바나나에 달걀을 풀어 넣고 밀가루를 섞어 멍울 없는 반죽을 만든다. 단맛은 바나나로만 낸다.",
+      "약불로 달군 팬에 식용유를 얇게 두르고 반죽을 아기 손바닥보다 작은 크기로 올린다.",
+      "속까지 완전히 익도록 앞뒤로 2~3분씩 굽는다.",
+      "한 김 식힌 뒤 손가락 크기로 잘라 아기가 스스로 쥐고 먹게 한다."
+    ],
+    "allergens": [
+      "wheat",
+      "egg"
+    ]
+  },
+  {
+    "slug": "steamed-sweet-potato-sticks",
+    "title": "찐 고구마 스틱",
+    "monthStage": "late",
+    "category": "간식",
+    "mainIngredient": "고구마·감자",
+    "servings": "2회분",
+    "cookMinutes": 20,
+    "difficulty": 1,
+    "summary": "손에 쥐기 좋은 크기로 자른 촉촉한 고구마 핑거푸드예요.",
+    "ingredients": [
+      {
+        "name": "고구마",
+        "amount": "100g"
+      },
+      {
+        "name": "물",
+        "amount": "10ml"
+      }
+    ],
+    "steps": [
+      "고구마는 껍질을 벗기고 어른 새끼손가락 굵기의 스틱 모양으로 자른다.",
+      "김이 오른 찜기에 12~15분 쪄서 숟가락으로 쉽게 으깨질 만큼 부드럽게 익힌다.",
+      "퍽퍽하면 물 10ml를 겉면에 발라 촉촉하게 만든다.",
+      "한 김 식혀 아기가 스스로 쥐고 먹게 하고, 목이 멜 수 있으니 반드시 곁에서 지켜보며 물을 함께 준다."
+    ],
+    "allergens": []
+  },
+  {
+    "slug": "chicken-veggie-baby-risotto",
+    "title": "닭고기 채소 아기 리조또",
+    "monthStage": "late",
+    "category": "특식",
+    "mainIngredient": "고기",
+    "servings": "2회분",
+    "cookMinutes": 25,
+    "difficulty": 2,
+    "summary": "우유 대신 아기치즈로 고소하게 마무리한 특별한 날의 한 그릇 리조또. 돌 전 아기도 안심이에요.",
+    "ingredients": [
+      {
+        "name": "진밥",
+        "amount": "100g"
+      },
+      {
+        "name": "닭안심",
+        "amount": "20g"
+      },
+      {
+        "name": "양파",
+        "amount": "10g"
+      },
+      {
+        "name": "애호박",
+        "amount": "15g"
+      },
+      {
+        "name": "아기치즈",
+        "amount": "18g"
+      },
+      {
+        "name": "물",
+        "amount": "100ml"
+      }
+    ],
+    "steps": [
+      "닭안심은 힘줄을 제거하고 삶아서 잘게 다진다.",
+      "양파와 애호박은 껍질을 벗겨 잘게 다진다.",
+      "냄비에 물 100ml와 채소를 넣고 무를 때까지 끓인다.",
+      "진밥과 닭고기를 넣고 물기가 자작해질 때까지 저어가며 끓인다.",
+      "불을 끄고 아기치즈를 올려 녹이며 섞는다. 우유 대신 아기치즈로 고소한 맛을 낸다.",
+      "한 김 식혀 무른 덩어리 질감인지 확인한 뒤 담아 낸다."
+    ],
+    "allergens": [
+      "chicken",
+      "milk"
+    ]
+  },
+  {
+    "slug": "beef-veggie-special-bowl",
+    "title": "소고기 채소 무른덮밥",
+    "monthStage": "late",
+    "category": "특식",
+    "mainIngredient": "고기",
+    "servings": "2회분",
+    "cookMinutes": 25,
+    "difficulty": 2,
+    "summary": "걸쭉한 채소 소스를 진밥 위에 얹은 간 없는 아기 덮밥 특식이에요.",
+    "ingredients": [
+      {
+        "name": "진밥",
+        "amount": "100g"
+      },
+      {
+        "name": "다진 소고기",
+        "amount": "25g"
+      },
+      {
+        "name": "애호박",
+        "amount": "15g"
+      },
+      {
+        "name": "당근",
+        "amount": "10g"
+      },
+      {
+        "name": "양파",
+        "amount": "10g"
+      },
+      {
+        "name": "물",
+        "amount": "80ml"
+      }
+    ],
+    "steps": [
+      "다진 소고기는 핏물을 빼고, 애호박·당근·양파는 잘게 다진다.",
+      "냄비에 물 80ml와 당근·양파를 넣고 무를 때까지 끓인다.",
+      "소고기와 애호박을 넣고 고기가 완전히 익을 때까지 저어가며 끓인다.",
+      "국물이 자작하게 졸아 걸쭉해지면 불을 끈다. 간은 하지 않는다.",
+      "그릇에 진밥을 담고 소스를 얹어 고루 섞은 뒤 한 김 식혀 준다."
+    ],
+    "allergens": [
+      "beef"
+    ]
+  }
+]

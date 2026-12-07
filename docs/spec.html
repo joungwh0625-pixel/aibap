@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아이밥 — 기능 명세서 (G0)</title>
+<style>
+  :root{
+    --brand:#3a9e6a; --brand-bg:#e7f5ee; --warm:#d98a3a; --warm-bg:#fdeede; --coupang:#ff6f3c;
+    --ink:#222429; --muted:#5a6472; --faint:#8a94a3; --bg:#f4f6f8; --surface:#fff;
+    --border:#e6e9ee; --border-soft:#f0f2f5;
+    --r1:#3a9e6a; --r2:#d98a3a; --r3:#6a7bff; --r4:#8a94a3;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Pretendard',-apple-system,'Segoe UI','Malgun Gothic',sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:220px 1fr;gap:40px}
+  header.top{grid-column:1/-1;padding:36px 0 8px;border-bottom:2px solid var(--border)}
+  header.top h1{margin:0 0 6px;font-size:26px;letter-spacing:-.5px}
+  header.top .sub{color:var(--muted);font-size:14px;margin:0}
+  header.top .meta{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+  nav.toc{position:sticky;top:16px;align-self:start;font-size:13.5px;padding-top:12px}
+  nav.toc a{display:block;color:var(--muted);padding:5px 0;border-left:2px solid transparent;padding-left:12px;margin-left:-2px}
+  nav.toc a:hover{color:var(--brand)}
+  nav.toc a.h2{font-weight:600;color:var(--ink);margin-top:12px}
+  main{min-width:0;padding-bottom:80px}
+  section{padding-top:28px}
+  h2{font-size:20px;margin:0 0 4px;padding-top:8px;letter-spacing:-.3px}
+  h2 .k{color:var(--faint);font-weight:600;font-size:14px;margin-right:8px}
+  h3{font-size:15.5px;margin:22px 0 8px}
+  p{margin:0 0 10px}
+  .lead{color:var(--muted)}
+  code{background:#eef1f4;border-radius:5px;padding:1px 6px;font-size:.88em;font-family:ui-monospace,Consolas,monospace}
+  .badge{display:inline-block;font-size:11px;font-weight:800;padding:2px 9px;border-radius:999px;color:#fff;letter-spacing:.3px}
+  .b-r1{background:var(--r1)} .b-r2{background:var(--warm)} .b-r3{background:#6a7bff} .b-r4{background:#8a94a3}
+  .b-out{background:#eef1f4;color:var(--muted);font-weight:700}
+  .tree{list-style:none;padding-left:0;margin:8px 0}
+  .tree li{padding:3px 0}
+  .tree ul{list-style:none;padding-left:20px;border-left:1px dashed #d8dee6;margin:4px 0 4px 6px}
+  .tree .node{font-weight:600}
+  .cards{display:grid;gap:14px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px 20px;box-shadow:0 2px 10px rgba(0,0,0,.03)}
+  .card h3{margin:0 0 2px;display:flex;align-items:center;gap:8px;font-size:16px}
+  .card .path{color:var(--faint);font-size:12.5px;font-family:ui-monospace,Consolas,monospace;margin-bottom:12px}
+  .kv{display:grid;grid-template-columns:88px 1fr;gap:6px 14px;font-size:13.5px}
+  .kv dt{color:var(--muted);font-weight:600}
+  .kv dd{margin:0}
+  .kv dd ul{margin:0;padding-left:18px}
+  .kv dd li{margin:2px 0}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0;background:var(--surface);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--border-soft);vertical-align:top}
+  th{background:#f7f9fa;font-size:12px;color:var(--muted);letter-spacing:.2px}
+  td code{font-size:12px}
+  .scroll{overflow-x:auto}
+  .pill{display:inline-block;background:var(--brand-bg);color:var(--brand);font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;margin:0 4px 4px 0}
+  .pill.w{background:var(--warm-bg);color:#b56d24}
+  .note{border-left:3px solid var(--brand);background:#f3faf6;padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;color:#2f5c45;margin:10px 0}
+  .warn{background:#fff7ed;border-left:3px solid var(--warm);padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;color:#8a5a1a;margin:10px 0}
+  .navmap{display:flex;gap:8px;flex-wrap:wrap;font-size:13px}
+  .navmap .tab{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:8px 14px;font-weight:600}
+  @media(max-width:760px){.wrap{grid-template-columns:1fr;gap:0}nav.toc{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>아이밥 — 기능 명세서</h1>
+    <p class="sub">영유아식 레시피 웹앱 · G0 기획게이트 산출물 · 위스키 검토용</p>
+    <div class="meta">
+      <span class="badge b-r1">R1 현재</span>
+      <span class="badge b-r2">R2</span>
+      <span class="badge b-r3">R3</span>
+      <span class="badge b-r4">R4</span>
+      <span class="badge b-out">2026-07-15 · G0 통과(적대 2렌즈 19건 triage 반영)</span>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <a class="h2" href="#overview">개요</a>
+    <a class="h2" href="#tree">1. 기능트리</a>
+    <a class="h2" href="#pages">2. 페이지 정의 (R1)</a>
+    <a href="#p-onboard">· 온보딩</a>
+    <a href="#p-auth">· 로그인/가입</a>
+    <a href="#p-home">· 홈</a>
+    <a href="#p-explore">· 탐색</a>
+    <a href="#p-detail">· 레시피 상세</a>
+    <a href="#p-scrap">· 검색/스크랩</a>
+    <a class="h2" href="#nav">3. 내비게이션</a>
+    <a class="h2" href="#schema">4. DB 스키마</a>
+    <a class="h2" href="#policy">5. 정책</a>
+  </nav>
+
+  <main>
+    <section id="overview">
+      <h2><span class="k">§0</span>개요</h2>
+      <p class="lead">이유식·유아식 레시피 + 주간 식단표 + 재료 쿠팡 장보기까지 잇는 영유아식 앱. 콘텐츠는 <b>운영이 큐레이션</b>(아기 먹거리 신뢰성), 개인화 축은 <b>아이 월령 + 알러지</b>, 수익화는 <b>쿠팡파트너스</b>.</p>
+      <p><b>아키텍처</b> — <code>app.도메인</code>(모바일 앱뷰, 폭 420) / <code>www.도메인</code>(데스크탑 웹뷰) 도메인 분리(뷰포트 리다이렉트). 스택 = Vite+React+TS + Supabase(Auth·Postgres·Storage·RLS) + Vercel.</p>
+      <p><b>v1 = 얇게 관통.</b> R1은 아래 6화면(app 모바일)으로 인증→개인화→탐색을 관통. 식단표·수익화(R2)·운영 어드민(R3)·데스크탑 SEO(R4)는 순차.</p>
+      <div class="note">이 문서는 <b>무엇을 만드는가</b>(기능·화면·데이터). <b>왜 이렇게 결정했나</b>(ADR·근거·보류)는 <code>docs/decisions.md</code>.</div>
+    </section>
+
+    <section id="tree">
+      <h2><span class="k">§1</span>기능트리 (전체 앱 · R1 표시)</h2>
+      <ul class="tree">
+        <li><span class="node">진입·인증</span> <span class="badge b-r1">R1</span>
+          <ul>
+            <li>온보딩 — 아이 생년월일(→월령 자동)·알러지 복수선택 → 개인화 축</li>
+            <li>로그인/회원가입 — 이메일 <span class="badge b-r1">R1</span> + 카카오·구글 <span class="badge b-out">R1후반/R3</span></li>
+          </ul>
+        </li>
+        <li><span class="node">탐색·열람</span> <span class="badge b-r1">R1</span>
+          <ul>
+            <li>홈 — 월령 탭·배너 캐러셀·카테고리·이번 주 추천(개인화)·월령별 인기</li>
+            <li>레시피 탐색 — 월령·재료·유형·알러지제외 필터 + 정렬</li>
+            <li>레시피 상세 — 대표사진·월령뱃지·재료(쿠팡)·조리순서·영양/알러지·후기</li>
+            <li>검색 — 최근·인기 검색어</li>
+            <li>스크랩 — 폴더 탭 저장</li>
+          </ul>
+        </li>
+        <li><span class="node">식단표 (차별)</span> <span class="badge b-r2">R2</span>
+          <ul>
+            <li>식단표 다이어리 — 주 7칸 × 3끼 슬롯 (월간 토글은 후속)</li>
+            <li>레시피 담기 — 슬롯에 추천/스크랩/최근에서 담기(바텀시트)</li>
+            <li>장보기 리스트 — 식단 재료 취합·체크·수량 → 쿠팡 일괄</li>
+          </ul>
+        </li>
+        <li><span class="node">계정·부가</span> <span class="badge b-r3">R3</span>
+          <ul>
+            <li>MY — 프로필+아이정보·통계·아이관리/설정</li>
+            <li>알림 — 월령 알림·이벤트·식단 리마인드</li>
+            <li>이벤트/기획전 — 배너 + 상품카드 → 쿠팡(커머스 랜딩)</li>
+          </ul>
+        </li>
+        <li><span class="node">운영 어드민</span> <span class="badge b-r3">R3</span>
+          <ul>
+            <li>대시보드 — 통계 카드·최근 활동</li>
+            <li>레시피 관리 — 목록·등록/편집(제목·사진·월령·재료·스텝·영양·쿠팡URL)</li>
+            <li>배너·이벤트 관리 — 노출 기간·on/off·쿠팡 상품 매핑</li>
+          </ul>
+        </li>
+        <li><span class="node">www 데스크탑 · SEO</span> <span class="badge b-r4">R4</span>
+          <ul><li>데스크탑 홈·상세 (GNB·사이드·3열) + 상세 프리렌더/색인</li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <section id="pages">
+      <h2><span class="k">§2</span>페이지 정의 — R1 6화면</h2>
+      <p class="lead">각 화면: 목적 · 주요 요소 · 데이터(테이블) · 액션 · 개인화 · 엣지케이스.</p>
+      <div class="cards">
+
+        <div class="card" id="p-onboard">
+          <h3><span class="badge b-r1">R1</span> 온보딩 (아이 정보)</h3>
+          <div class="path">/onboarding</div>
+          <dl class="kv">
+            <dt>목적</dt><dd>개인화 축(월령·알러지) 확보. 첫 실행 1회.</dd>
+            <dt>주요 요소</dt><dd>진행바 · 생년월일 입력(→월령 자동) · 알러지 칩 복수선택(우유·계란·밀·견과·갑각류·대두…) · 다음 버튼 · <b>[G0-P7] 건너뛰기/나중에</b></dd>
+            <dt>데이터</dt><dd>비로그인=로컬(localStorage) 저장 · 로그인 후 <code>children</code> insert. <b>[G0-P8/D9] 승계</b>: 로그인 시 로컬→DB 1회 이관.</dd>
+            <dt>액션</dt><dd>완료/스킵 → 홈 · <b>[G0-P3] 편집 재진입</b>: 홈 아이 칩/셋팅에서 이 화면 편집모드로(알러지 오타·성장 반영)</dd>
+            <dt>개인화</dt><dd>여기 입력이 홈 추천·탐색 기본필터·알러지 제외의 기준점. 스킵 시 기본(초기).</dd>
+            <dt>엣지</dt><dd>미래 날짜·먼 과거 방지 · 4개월 미만 클램프(early) · 알러지 0개 허용 · 재진입 시 기존값 프리필</dd>
+          </dl>
+        </div>
+
+        <div class="card" id="p-auth">
+          <h3><span class="badge b-r1">R1</span> 로그인 / 회원가입</h3>
+          <div class="path">/login · /signup</div>
+          <dl class="kv">
+            <dt>목적</dt><dd>스크랩·식단·개인화 저장을 위한 계정. 열람은 비로그인 허용(기본안).</dd>
+            <dt>주요 요소</dt><dd>이메일·비밀번호 · 로그인/가입 전환 · 소셜(카카오 웜/구글, 자리만 R1) · 에러 인라인</dd>
+            <dt>데이터</dt><dd>Supabase Auth → <code>profiles</code> upsert(role=user)</dd>
+            <dt>액션</dt><dd>가입/로그인 성공 → 이전 화면 또는 홈(+로컬 승계 D9) · <b>[G0-P5] 로그아웃 R1 진입점</b>(홈 헤더 아이 칩 메뉴 — MY=R3라 임시 배치)</dd>
+            <dt>엣지</dt><dd>중복 이메일·약한 비번·잘못된 자격 메시지 · 세션 지속 · 소셜 미설정 시 버튼 비활성+안내</dd>
+          </dl>
+        </div>
+
+        <div class="card" id="p-home">
+          <h3><span class="badge b-r1">R1</span> 홈</h3>
+          <div class="path">/</div>
+          <dl class="kv">
+            <dt>목적</dt><dd>월령 맞춤 발견 진입. 탐색·상세로 관통 시작점.</dd>
+            <dt>주요 요소</dt><dd>상단바(로고·검색·<b>아이 칩 메뉴</b>) · <b>[G0-P1] 알림 아이콘 R1 숨김</b>(알림화면=R3) · 월령 밑줄탭(초기/중기/후기/완료기/유아식) · 배너 캐러셀 · 카테고리 원형 · <b>이번 주 추천(가로 카드)</b> · 이벤트 배너(쿠팡) · 월령별 인기(랭킹) · 하단 탭바</dd>
+            <dt>데이터</dt><dd><code>recipes</code>(is_published, month_stage 매칭, view_count 정렬) · 활성 <code>children</code>(월령) · (배너/이벤트는 R3, R1은 시드). 추천 = 쿼리(placement 큐레이션은 R3 보류)</dd>
+            <dt>액션</dt><dd>월령탭 전환 필터 · 카드/랭킹 → 상세 · 검색 → 검색화면 · <b>[G0-P4] 카테고리 원형 → 탐색(category 프리셋)</b> · 아이 칩 → 편집/로그아웃</dd>
+            <dt>개인화</dt><dd>"이번 주 추천" = 활성 아이 월령 매칭 + 알러지 제외(`NOT allergen_flags && allergies`). 미로그인/무자녀는 기본(초기) 노출.</dd>
+            <dt>엣지</dt><dd>추천 0건 빈상태 · 월령 경계(개월 계산) · 배너 없음</dd>
+          </dl>
+        </div>
+
+        <div class="card" id="p-explore">
+          <h3><span class="badge b-r1">R1</span> 레시피 탐색</h3>
+          <div class="path">/explore</div>
+          <dl class="kv">
+            <dt>목적</dt><dd>필터로 원하는 레시피 좁히기(그리드).</dd>
+            <dt>주요 요소</dt><dd>필터바(월령▾·재료▾·유형▾·알러지제외▾) · 정렬(추천/최신/인기) · 2열 카드 그리드 · 탭바</dd>
+            <dt>데이터</dt><dd><code>recipes</code> 필터 쿼리(month_stage·category·allergen_flags 제외·정렬)</dd>
+            <dt>액션</dt><dd>필터/정렬 변경 → 재쿼리 · 카드 → 상세 · (무한스크롤/페이지)</dd>
+            <dt>개인화</dt><dd>진입 시 월령 필터 = 내 아이 월령 프리셋 · 알러지제외 기본 on(내 알러지)</dd>
+            <dt>엣지</dt><dd>결과 0건 · 필터 조합 충돌 · 로딩 스켈레톤</dd>
+          </dl>
+        </div>
+
+        <div class="card" id="p-detail">
+          <h3><span class="badge b-r1">R1</span> 레시피 상세</h3>
+          <div class="path">/recipe/:slug</div>
+          <dl class="kv">
+            <dt>목적</dt><dd>조리 정보 + 재료 쿠팡 구매 + 스크랩/(후속)담기 진입. www SEO 랜딩 대상.</dd>
+            <dt>주요 요소</dt><dd>대표사진 · 제목·월령뱃지·알러지뱃지 · 분량/시간/난이도 · <b>재료 리스트(각 항목 '구매'=쿠팡)</b> · 조리 순서 · 영양·알러지 정보 · 후기(운영) · 스크랩 버튼 · <b>[G0-P2/D10] 쿠팡 제휴 고지 문구(필수)</b></dd>
+            <dt>데이터</dt><dd><code>recipes</code> + <code>recipe_ingredients</code>(coupang_url) + <code>recipe_steps</code> + <code>recipe_reviews</code> · <code>scraps</code>(내 스크랩 여부)</dd>
+            <dt>액션</dt><dd>재료 '구매' → 쿠팡 새 창(rel=nofollow noopener) · 스크랩 토글(R1 단일, 폴더선택 R2) · <b>[G0-C2] 조회수 = RPC <code>increment_recipe_view</code></b>(UPDATE 개방 금지) · (담기 R2)</dd>
+            <dt>개인화</dt><dd>내 아이 알러지 포함 재료 경고 하이라이트</dd>
+            <dt>엣지</dt><dd>미공개/삭제 슬러그 404 · coupang_url 없는 재료(구매 숨김) · 비로그인 스크랩 시 로그인 유도 · <b>제휴 고지 누락 = G1 보안/퍼블리싱 렌즈 체크</b></dd>
+          </dl>
+        </div>
+
+        <div class="card" id="p-scrap">
+          <h3><span class="badge b-r1">R1</span> 검색 · 스크랩</h3>
+          <div class="path">/search · /scraps</div>
+          <dl class="kv">
+            <dt>목적</dt><dd>검색: 요리·재료로 찾기. 스크랩: 저장한 레시피 재열람(R1 리텐션 유일 씨앗).</dd>
+            <dt>주요 요소</dt><dd><b>검색</b> — 입력창·최근 검색어(로컬)·인기 검색어 · 결과 리스트<br><b>스크랩</b> — <b>[G0-P6] R1은 폴더 없는 단일 리스트</b>(폴더 탭·CRUD는 R2로 이관 = 과투자 제거)</dd>
+            <dt>데이터</dt><dd>검색: <code>recipes</code> ILIKE(title·재료) · 최근=localStorage · 인기=시드(집계는 R2) · 스크랩: <code>scraps</code>(folder_id R1 미사용)</dd>
+            <dt>액션</dt><dd>검색어 입력→결과 · 최근어 탭 재검색 · 스크랩 항목→상세(재열람 loop) · 스크랩 해제</dd>
+            <dt>엣지</dt><dd>결과 0건 · 최근어 비움 · 스크랩 0건 빈상태 · 비로그인 스크랩 탭 접근→로그인 유도</dd>
+          </dl>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="nav">
+      <h2><span class="k">§3</span>내비게이션 (app 모바일)</h2>
+      <p class="lead">하단 탭바 5개 + 스택 전이. www 데스크탑 GNB는 R4.</p>
+      <div class="navmap">
+        <span class="tab">🏠 홈</span>
+        <span class="tab">🔍 탐색</span>
+        <span class="tab">📅 식단표 <span class="badge b-r2">R2</span></span>
+        <span class="tab">🔖 스크랩</span>
+        <span class="tab">👤 MY <span class="badge b-r3">R3</span></span>
+      </div>
+      <div class="warn">[G0] R1 탭바: 홈·탐색·스크랩 <b>활성</b>. 식단표·MY 탭 = 자리만(비활성/"준비중"). <b>홈 알림 아이콘 R1 숨김</b>(알림=R3). 눌리는 요소는 전부 목적지 있음 — 데드엔드 0(GH 확인 포인트).</div>
+      <p>전이: 홈/탐색/검색/스크랩 카드 → <b>상세</b> → (스크랩 토글·재료 쿠팡). 카테고리 원형 → 탐색(프리셋). 아이 칩 → 편집/로그아웃. 온보딩(스킵 가능) 첫 실행 후 홈. 로그인은 보호 액션(스크랩) 시 인터셉트 + 로컬 승계.</p>
+    </section>
+
+    <section id="schema">
+      <h2><span class="k">§4</span>DB 스키마 (★ = R1 생성)</h2>
+      <div class="scroll">
+      <table>
+        <thead><tr><th style="width:150px">테이블</th><th>주요 컬럼</th><th style="width:230px">관계 · RLS</th></tr></thead>
+        <tbody>
+          <tr><td><b>★ profiles</b></td><td><code>id</code>(=auth.users), email, display_name, role(default 'user'), created_at</td><td>본인 read/update <b>(WITH CHECK role 불변 — C1 권한상승 차단)</b>, admin 전체</td></tr>
+          <tr><td><b>★ children</b></td><td>id, <code>user_id</code>, name, birth_date NN, <code>allergies[] NN DEFAULT '{}'</code>, is_active, created_at</td><td>owner (WITH CHECK uid) · <b>partial UNIQUE(user_id) WHERE is_active</b></td></tr>
+          <tr><td><b>★ recipes</b></td><td>id, <code>slug</code> uniq, title, thumbnail/hero_url, month_stage(enum), category, servings, cook_minutes, difficulty, summary, nutrition(jsonb), <code>allergen_flags[] NN</code>, is_published, view_count, created_by, ts · <b>idx: (stage,created)·(view_count)·GIN(allergen)</b></td><td>published=전체 read, admin CRUD</td></tr>
+          <tr><td><b>★ recipe_ingredients</b></td><td>id, <code>recipe_id</code>, name, amount, <code>coupang_url</code>?(허용도메인 CHECK), sort</td><td><b>SELECT: EXISTS(published) — C3</b> · admin write</td></tr>
+          <tr><td><b>★ recipe_steps</b></td><td>id, <code>recipe_id</code>, step_no, body, image_url?</td><td><b>SELECT: EXISTS(published)</b> · admin write</td></tr>
+          <tr><td><b>★ recipe_reviews</b></td><td>id, recipe_id, author_type(admin), rating, body, created_at</td><td><b>SELECT: EXISTS(published)</b> · admin write (R1 시드)</td></tr>
+          <tr><td><b>★ scraps</b></td><td>id, <code>user_id</code>, <code>recipe_id</code>, folder_id?(R1 미사용), created_at · UNIQUE(user,recipe)</td><td>owner (WITH CHECK uid)</td></tr>
+          <tr><td><b>★ RPC</b> increment_recipe_view</td><td>SECURITY DEFINER · published view_count 원자적 +1 (C2)</td><td>anon 호출 가능</td></tr>
+          <tr><td><b>★ FN</b> month_stage_of</td><td>(birth_date, ref KST) → stage · 단계 경계 단일 권위(C4/D12)</td><td>—</td></tr>
+          <tr><td>scrap_folders + 폴더 CRUD</td><td>id, user_id, name, sort · scraps.folder_id (id,user_id) 복합FK</td><td><span class="badge b-r2">R2</span> (P6 과투자 이관)</td></tr>
+          <tr><td>meal_plans / _items · shopping_list_items</td><td>user_id, child_id, date / meal_type, recipe_id / week, ingredient, checked</td><td><span class="badge b-r2">R2</span></td></tr>
+          <tr><td>banners / events / event_products / notifications / recipe_placements</td><td>이미지·링크·기간·on/off·매핑 · 추천 큐레이션</td><td><span class="badge b-r3">R3</span></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="note">원칙(카피캣 교훈 이식): 집계=뷰/함수 분리 · 민감연산 SECURITY DEFINER · 자식 테이블도 RLS 명시 · 다중쓰기 트랜잭션 RPC.</div>
+    </section>
+
+    <section id="policy">
+      <h2><span class="k">§5</span>정책</h2>
+      <h3>개인화</h3>
+      <p>온보딩 월령·알러지 → ①홈 "이번 주 추천"(월령 매칭·알러지 제외) ②탐색 기본 필터(내 월령·알러지제외 on) ③상세 알러지 재료 경고. 미로그인/무자녀는 기본(초기) 노출.</p>
+      <h3>쿠팡파트너스 수익화</h3>
+      <p>재료별 <code>coupang_url</code>은 <b>어드민 등록</b>(R3), R1은 시드 URL로 '구매' 버튼 새 창. 파트너스 키는 서버(Edge Function)에서만 — <b>프론트 노출 금지</b>. DB엔 허용도메인(coupang.com/link.coupang.com) 검증 통과 URL만 저장.</p>
+      <div class="warn"><b>[G0-P2/D10] 제휴 고지 필수(법적)</b>: 쿠팡 링크 노출 화면엔 "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따라 일정액의 수수료를 제공받습니다" 고지 필수. 미표기=약관 위반·계정 정지. R1 상세 하단 고정.</div>
+      <h3>운영 큐레이션</h3>
+      <p>레시피·후기는 운영 작성(UGC 아님). R1~R2는 시드 데이터, R3 어드민이 공급원. 사용자 후기는 신뢰·BM 게이트 후 검토.</p>
+      <div class="note"><b>G0 미결 해소</b>: Q1 비로그인 열람=허용(스크랩만 로그인) · Q2 slug=어드민 수기+`r-{id}` 폴백 · Q3 알러지=검증코드 text[] NOT NULL · Q4 시드=5단계×3+ 매트릭스(미공개·알러지충돌·URL유무 포함). 상세·보류원장 = decisions.md.</div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

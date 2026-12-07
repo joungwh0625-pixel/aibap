@@ -1,0 +1,54 @@
+/* 아이밥 디자인 토큰 — 목업(docs 참조: recipe-copycat/docs/aibap/mockup.html)에서 추출.
+   레퍼런스 레이아웃 문법: 야놀자·네이버웹툰·캐치테이블 (aibap-track 메모리) */
+:root {
+  /* 브랜드 */
+  --brand: #3a9e6a;          /* 프라이머리 그린 — 아이콘·보더·큰 그래픽용(흰 글자 배경으론 3.3:1 미달) */
+  --brand-strong: #28794f;   /* 흰 글자 4.6:1 · 흰 배경 위 텍스트 4.6:1 — CTA·활성 칩·활성 탭 [최종QC ★대비] */
+  --brand-bg: #e7f5ee;       /* 연한 그린 배경 */
+  --warm: #d98a3a;           /* 웜 액센트 */
+  --warm-bg: #fdeede;
+  --coupang: #ff6f3c;        /* 쿠팡 구매 CTA */
+
+  /* 텍스트 (AA 4.5:1 이상, G1-U2) */
+  --text: #222429;
+  --text-muted: #545e6b;
+  --text-faint: #6b7280;   /* was #98a0ab (2.6:1) → 4.6:1 */
+  --on-brand: #ffffff;
+  --on-tint-green: #1c6141; /* 그린 틴트 위 텍스트 4.5:1+ */
+  --on-tint-warm: #86490f;  /* 웜 틴트 위 텍스트 4.5:1+ */
+
+  /* 표면 */
+  --bg: #eef0f4;             /* 페이지 배경 */
+  --surface: #ffffff;
+  --surface-alt: #f6f7f9;
+  --dark: #2b3038;           /* MY 헤더·어드민 네비 */
+  --dark-2: #3a4048;
+
+  /* 보더 */
+  --border: #e6e9ee;
+  --border-soft: #f0f2f5;
+  --border-strong: #d5d9e0;
+
+  /* 라운드 */
+  --r-card: 20px;
+  --r-banner: 15px;
+  --r-thumb: 10px;
+  --r-btn: 12px;
+  --r-field: 10px;
+  --r-pill: 999px;
+
+  /* 간격 */
+  --pad: 16px;
+  --gap-sec: 24px;
+
+  /* 그림자 */
+  --shadow-card: 0 6px 22px rgba(0, 0, 0, .06);
+
+  /* 레이아웃 */
+  --app-max: 420px;          /* app.도메인 모바일 앱뷰 폭 상한 */
+  --tabbar-h: 56px;
+
+  /* 알러지 뱃지 등 상태색 */
+  --danger: #e5484d;
+  --danger-bg: #ffeff0;
+}

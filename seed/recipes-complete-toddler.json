@@ -1,0 +1,1123 @@
+[
+  {
+    "slug": "beef-veggie-rice-bowl",
+    "title": "소고기 채소 덮밥",
+    "monthStage": "complete",
+    "category": "밥",
+    "mainIngredient": "소고기",
+    "servings": "2회분",
+    "cookMinutes": 25,
+    "difficulty": 2,
+    "summary": "다진 소고기와 채소를 걸쭉하게 끓여 진밥에 끼얹는 무염 아기 덮밥",
+    "ingredients": [
+      {
+        "name": "진밥",
+        "amount": "160g"
+      },
+      {
+        "name": "다진 소고기",
+        "amount": "60g"
+      },
+      {
+        "name": "애호박",
+        "amount": "30g"
+      },
+      {
+        "name": "당근",
+        "amount": "20g"
+      },
+      {
+        "name": "양파",
+        "amount": "20g"
+      },
+      {
+        "name": "다시마 육수",
+        "amount": "150ml"
+      },
+      {
+        "name": "감자전분",
+        "amount": "5g"
+      },
+      {
+        "name": "물",
+        "amount": "15ml"
+      },
+      {
+        "name": "참기름",
+        "amount": "3ml"
+      }
+    ],
+    "steps": [
+      "애호박, 당근, 양파는 아이가 씹기 좋도록 5mm 크기로 잘게 썬다.",
+      "냄비에 참기름을 두르고 다진 소고기를 넣어 핏기가 완전히 없어질 때까지 볶는다.",
+      "썰어 둔 채소와 다시마 육수를 넣고 채소가 푹 무를 때까지 7~8분 끓인다.",
+      "감자전분을 물 15ml에 풀어 넣고 저어 가며 걸쭉하게 농도를 잡는다. 소금·간장 간은 하지 않는다.",
+      "진밥(또는 살짝 된밥) 위에 한 김 식혀서 끼얹어 낸다."
+    ],
+    "allergens": [
+      "beef"
+    ]
+  },
+  {
+    "slug": "egg-veggie-fried-rice",
+    "title": "계란 채소 볶음밥",
+    "monthStage": "complete",
+    "category": "밥",
+    "mainIngredient": "계란",
+    "servings": "2회분",
+    "cookMinutes": 20,
+    "difficulty": 1,
+    "summary": "완숙 스크램블 계란과 잘게 다진 채소로 만드는 무염 아기 볶음밥",
+    "ingredients": [
+      {
+        "name": "진밥",
+        "amount": "160g"
+      },
+      {
+        "name": "계란",
+        "amount": "50g"
+      },
+      {
+        "name": "당근",
+        "amount": "20g"
+      },
+      {
+        "name": "애호박",
+        "amount": "20g"
+      },
+      {
+        "name": "브로콜리",
+        "amount": "20g"
+      },
+      {
+        "name": "식용유",
+        "amount": "5ml"
+      },
+      {
+        "name": "참기름",
+        "amount": "3ml"
+      }
+    ],
+    "steps": [
+      "당근, 애호박, 브로콜리는 3~5mm 크기로 곱게 다진다.",
+      "팬에 식용유를 두르고 계란을 풀어 넣어 완전히 익힌 스크램블을 만든 뒤 덜어 둔다. 반숙은 금지.",
+      "같은 팬에 다진 채소를 넣고 무르게 볶는다.",
+      "진밥과 스크램블 계란을 넣고 고루 섞으며 볶는다.",
+      "불을 끄고 참기름을 둘러 마무리한다. 소금 간은 하지 않는다."
+    ],
+    "allergens": [
+      "egg"
+    ]
+  },
+  {
+    "slug": "chicken-broccoli-rice-balls",
+    "title": "닭고기 브로콜리 주먹밥",
+    "monthStage": "complete",
+    "category": "밥",
+    "mainIngredient": "닭고기",
+    "servings": "2회분",
+    "cookMinutes": 25,
+    "difficulty": 2,
+    "summary": "삶은 닭안심과 데친 채소를 섞어 한입 크기로 빚은 무염 주먹밥",
+    "ingredients": [
+      {
+        "name": "진밥",
+        "amount": "160g"
+      },
+      {
+        "name": "닭안심",
+        "amount": "50g"
+      },
+      {
+        "name": "브로콜리",
+        "amount": "30g"
+      },
+      {
+        "name": "당근",
+        "amount": "15g"
+      },
+      {
+        "name": "참기름",
+        "amount": "3ml"
+      }
+    ],
+    "steps": [
+      "닭안심은 끓는 물에 완전히 익도록 삶은 뒤 잘게 찢어 다시 한번 곱게 다진다.",
+      "브로콜리와 당근은 부드럽게 데쳐 3~5mm 크기로 곱게 다진다.",
+      "볼에 진밥, 닭고기, 채소, 참기름을 넣고 고루 섞는다. 소금 간은 하지 않는다.",
+      "아이가 스스로 집어 먹기 좋도록 지름 2cm 정도의 작은 한입 크기로 빚는다. 크게 빚으면 목에 걸릴 수 있으니 반드시 작게 만든다."
+    ],
+    "allergens": [
+      "chicken"
+    ]
+  },
+  {
+    "slug": "salmon-veggie-rice-bowl",
+    "title": "연어 채소 덮밥",
+    "monthStage": "complete",
+    "category": "밥",
+    "mainIngredient": "생선",
+    "servings": "2회분",
+    "cookMinutes": 25,
+    "difficulty": 2,
+    "summary": "쪄서 부순 연어와 채소를 걸쭉한 소스로 끼얹는 무염 아기 덮밥",
+    "ingredients": [
+      {
+        "name": "진밥",
+        "amount": "160g"
+      },
+      {
+        "name": "연어",
+        "amount": "50g"
+      },
+      {
+        "name": "애호박",
+        "amount": "30g"
+      },
+      {
+        "name": "양파",
+        "amount": "20g"
+      },
+      {
+        "name": "다시마 육수",
+        "amount": "150ml"
+      },
+      {
+        "name": "감자전분",
+        "amount": "5g"
+      },
+      {
+        "name": "물",
+        "amount": "15ml"
+      }
+    ],
+    "steps": [
+      "연어는 껍질과 가시를 꼼꼼히 제거하고 김이 오른 찜기에 쪄서 완전히 익힌 뒤 잘게 부순다. 부수면서 가시가 남아 있지 않은지 한 번 더 확인한다.",
+      "애호박과 양파는 5mm 크기로 잘게 썬다.",
+      "냄비에 다시마 육수와 채소를 넣고 채소가 푹 무를 때까지 5~6분 끓인다.",
+      "부순 연어를 넣고 2분 더 끓인 뒤, 물에 푼 감자전분을 넣어 걸쭉하게 농도를 잡는다.",
+      "진밥 위에 한 김 식혀서 끼얹어 낸다. 간은 하지 않는다."
+    ],
+    "allergens": [
+      "fish"
+    ]
+  },
+  {
+    "slug": "zucchini-egg-jeon",
+    "title": "애호박 계란전",
+    "monthStage": "complete",
+    "category": "반찬",
+    "mainIngredient": "채소",
+    "servings": "3회분",
+    "cookMinutes": 20,
+    "difficulty": 2,
+    "summary": "잘게 썬 애호박을 계란 반죽에 섞어 얇고 무르게 부친 무염 아기 전",
+    "ingredients": [
+      {
+        "name": "애호박",
+        "amount": "100g"
+      },
+      {
+        "name": "계란",
+        "amount": "50g"
+      },
+      {
+        "name": "밀가루",
+        "amount": "20g"
+      },
+      {
+        "name": "식용유",
+        "amount": "10ml"
+      }
+    ],
+    "steps": [
+      "애호박은 가늘게 채 썬 뒤 다시 잘게 썰어 아이가 씹기 쉽게 준비한다.",
+      "볼에 계란을 풀고 밀가루와 애호박을 넣어 되직한 반죽을 만든다. 소금은 넣지 않는다.",
+      "팬에 식용유를 얇게 두르고 약불에서 반죽을 한 숟가락씩 떠서 지름 4~5cm로 얇게 부친다.",
+      "앞뒤로 뒤집어 가며 속의 계란까지 완전히 익힌다. 덜 익은 부분이 없도록 확인한다.",
+      "한 김 식힌 뒤 아이 한입 크기로 잘라서 준다."
+    ],
+    "allergens": [
+      "egg",
+      "wheat"
+    ]
+  },
+  {
+    "slug": "tofu-veggie-jorim",
+    "title": "두부 채소 조림",
+    "monthStage": "complete",
+    "category": "반찬",
+    "mainIngredient": "두부·콩",
+    "servings": "3회분",
+    "cookMinutes": 20,
+    "difficulty": 1,
+    "summary": "두부와 채소를 다시마 육수에 뭉근히 조린 무염 아기 반찬",
+    "ingredients": [
+      {
+        "name": "두부",
+        "amount": "150g"
+      },
+      {
+        "name": "당근",
+        "amount": "20g"
+      },
+      {
+        "name": "애호박",
+        "amount": "30g"
+      },
+      {
+        "name": "다시마 육수",
+        "amount": "200ml"
+      },
+      {
+        "name": "참기름",
+        "amount": "3ml"
+      }
+    ],
+    "steps": [
+      "두부는 1.5cm 크기의 부드러운 큐브로 썰고, 당근과 애호박은 5mm 크기로 잘게 썬다.",
+      "냄비에 다시마 육수와 당근을 먼저 넣고 5분 끓여 무르게 만든다.",
+      "두부와 애호박을 넣고 국물이 자작해질 때까지 약불에서 7~8분 조린다.",
+      "불을 끄고 참기름을 둘러 마무리한다. 간장·소금 없이 다시마의 감칠맛으로만 낸다."
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "slug": "spinach-namul",
+    "title": "시금치 나물",
+    "monthStage": "complete",
+    "category": "반찬",
+    "mainIngredient": "채소",
+    "servings": "3회분",
+    "cookMinutes": 15,
+    "difficulty": 1,
+    "summary": "부드럽게 데친 시금치를 참기름에 무친 무염 아기 나물",
+    "ingredients": [
+      {
+        "name": "시금치",
+        "amount": "150g"
+      },
+      {
+        "name": "참기름",
+        "amount": "5ml"
+      },
+      {
+        "name": "빻은 볶음 깨",
+        "amount": "3g"
+      }
+    ],
+    "steps": [
+      "시금치는 뿌리를 잘라 깨끗이 씻고 끓는 물에 40초~1분 부드럽게 데친다.",
+      "찬물에 헹궈 물기를 꼭 짠 뒤 1~2cm 길이로 짧게 썬다. 길면 삼키기 어려우니 반드시 짧게 자른다.",
+      "참기름과 곱게 빻은 깨를 넣고 조물조물 무친다. 소금 간은 하지 않는다."
+    ],
+    "allergens": []
+  },
+  {
+    "slug": "beef-radish-jorim",
+    "title": "소고기 무 조림",
+    "monthStage": "complete",
+    "category": "반찬",
+    "mainIngredient": "고기",
+    "servings": "3회분",
+    "cookMinutes": 30,
+    "difficulty": 2,
+    "summary": "배즙의 단맛으로 간 없이 뭉근하게 조린 소고기 무 반찬",
+    "ingredients": [
+      {
+        "name": "소고기(우둔살)",
+        "amount": "80g"
+      },
+      {
+        "name": "무",
+        "amount": "100g"
+      },
+      {
+        "name": "배(간 것)",
+        "amount": "30g"
+      },
+      {
+        "name": "다시마 육수",
+        "amount": "250ml"
+      }
+    ],
+    "steps": [
+      "무는 5mm 두께로 얇게 나박썰기 하고, 소고기는 아이가 씹기 좋게 잘게 썬다.",
+      "냄비에 다시마 육수, 무, 소고기, 간 배를 모두 넣고 센 불에서 끓어오르면 약불로 줄인다.",
+      "뚜껑을 덮고 무가 숟가락으로 눌러 으깨질 만큼 푹 무를 때까지 15~20분 뭉근히 조린다.",
+      "간장·소금 없이 배의 단맛과 소고기의 감칠맛으로만 마무리하고, 한 김 식혀 낸다."
+    ],
+    "allergens": [
+      "beef"
+    ]
+  },
+  {
+    "slug": "chicken-tofu-meatballs",
+    "title": "닭고기 두부 완자",
+    "monthStage": "complete",
+    "category": "반찬",
+    "mainIngredient": "고기",
+    "servings": "3회분",
+    "cookMinutes": 30,
+    "difficulty": 2,
+    "summary": "닭안심과 두부를 섞어 부드럽게 빚은 무염 아기 완자",
+    "ingredients": [
+      {
+        "name": "닭안심",
+        "amount": "80g"
+      },
+      {
+        "name": "두부",
+        "amount": "80g"
+      },
+      {
+        "name": "당근",
+        "amount": "20g"
+      },
+      {
+        "name": "계란",
+        "amount": "25g"
+      },
+      {
+        "name": "감자전분",
+        "amount": "10g"
+      },
+      {
+        "name": "식용유",
+        "amount": "5ml"
+      }
+    ],
+    "steps": [
+      "두부는 면포로 물기를 꼭 짜서 곱게 으깨고, 닭안심과 당근은 최대한 곱게 다진다.",
+      "볼에 두부, 닭고기, 당근, 계란, 감자전분을 넣고 끈기가 생기도록 치대어 섞는다.",
+      "지름 2cm 정도의 작은 완자로 빚는다. 크면 목에 걸릴 수 있으니 반드시 작게 만든다.",
+      "팬에 식용유를 두르고 약불에서 굴려 가며 겉이 노릇해지고 속까지 완전히 익도록 8~10분 굽는다. 계란이 들어가므로 덜 익은 부분이 없어야 한다."
+    ],
+    "allergens": [
+      "chicken",
+      "soy",
+      "egg"
+    ]
+  },
+  {
+    "slug": "sweet-potato-cheese-balls",
+    "title": "고구마 치즈볼",
+    "monthStage": "complete",
+    "category": "간식",
+    "mainIngredient": "고구마·감자",
+    "servings": "2회분",
+    "cookMinutes": 20,
+    "difficulty": 1,
+    "summary": "찐 고구마에 아기치즈를 섞어 빚은 부드러운 핑거푸드 간식",
+    "ingredients": [
+      {
+        "name": "고구마",
+        "amount": "150g"
+      },
+      {
+        "name": "아기치즈",
+        "amount": "18g"
+      },
+      {
+        "name": "우유",
+        "amount": "20ml"
+      }
+    ],
+    "steps": [
+      "고구마는 껍질을 벗기고 김이 오른 찜기에 15분 정도 푹 찐다.",
+      "뜨거울 때 아기치즈와 우유를 넣고 덩어리 없이 부드럽게 으깬다.",
+      "한 김 식힌 뒤 지름 2cm 정도의 작은 볼 모양으로 빚는다.",
+      "완전히 식혀서 아이가 손으로 집어 먹게 준다. 설탕·소금은 넣지 않는다."
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  {
+    "slug": "apple-pear-compote",
+    "title": "사과 배 콤포트",
+    "monthStage": "complete",
+    "category": "간식",
+    "mainIngredient": "과일",
+    "servings": "3회분",
+    "cookMinutes": 20,
+    "difficulty": 1,
+    "summary": "설탕 없이 과일 단맛만으로 뭉근히 익힌 무설탕 과일 간식",
+    "ingredients": [
+      {
+        "name": "사과",
+        "amount": "100g"
+      },
+      {
+        "name": "배",
+        "amount": "100g"
+      },
+      {
+        "name": "물",
+        "amount": "100ml"
+      }
+    ],
+    "steps": [
+      "사과와 배는 껍질과 씨를 제거하고 5mm 크기의 작은 큐브로 썬다.",
+      "냄비에 과일과 물을 넣고 약불에서 10분 정도 뭉근히 익힌다.",
+      "과일이 포크로 쉽게 으깨질 만큼 무르면 불을 끈다. 설탕은 넣지 않는다.",
+      "완전히 식혀서 주고, 덩어리가 크게 남았으면 포크로 살짝 으깨어 준다."
+    ],
+    "allergens": []
+  },
+  {
+    "slug": "potato-egg-salad",
+    "title": "감자 계란 샐러드",
+    "monthStage": "complete",
+    "category": "간식",
+    "mainIngredient": "고구마·감자",
+    "servings": "2회분",
+    "cookMinutes": 25,
+    "difficulty": 1,
+    "summary": "완숙 계란과 으깬 감자를 요거트로 버무린 담백한 간식",
+    "ingredients": [
+      {
+        "name": "감자",
+        "amount": "150g"
+      },
+      {
+        "name": "계란",
+        "amount": "50g"
+      },
+      {
+        "name": "오이",
+        "amount": "20g"
+      },
+      {
+        "name": "플레인 요거트(무가당)",
+        "amount": "30g"
+      }
+    ],
+    "steps": [
+      "감자는 껍질을 벗겨 푹 삶은 뒤 부드럽게 으깬다.",
+      "계란은 12분 이상 삶아 반드시 완숙으로 익힌 뒤 잘게 다진다. 반숙은 주지 않는다.",
+      "오이는 얇게 저며 잘게 다진다.",
+      "으깬 감자, 계란, 오이를 무가당 플레인 요거트로 버무린다. 마요네즈·소금은 사용하지 않는다."
+    ],
+    "allergens": [
+      "egg",
+      "milk"
+    ]
+  },
+  {
+    "slug": "grape-yogurt-cup",
+    "title": "포도 요거트 컵",
+    "monthStage": "complete",
+    "category": "간식",
+    "mainIngredient": "과일",
+    "servings": "1회분",
+    "cookMinutes": 10,
+    "difficulty": 1,
+    "summary": "4등분한 포도와 바나나를 무가당 요거트에 얹은 과일 간식",
+    "ingredients": [
+      {
+        "name": "포도",
+        "amount": "60g"
+      },
+      {
+        "name": "바나나",
+        "amount": "50g"
+      },
+      {
+        "name": "플레인 요거트(무가당)",
+        "amount": "80g"
+      }
+    ],
+    "steps": [
+      "포도는 껍질을 벗기고 반드시 세로로 4등분한다. 통째로 주면 질식 위험이 있으므로 절대 통포도로 주지 않는다.",
+      "바나나는 5mm 두께로 썬 뒤 다시 4등분한다.",
+      "컵에 무가당 플레인 요거트를 담고 손질한 과일을 얹어 낸다. 꿀·시럽·설탕은 넣지 않는다."
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  {
+    "slug": "beef-seaweed-clear-soup",
+    "title": "맑은 소고기 미역국",
+    "monthStage": "complete",
+    "category": "국·탕",
+    "mainIngredient": "고기",
+    "servings": "4회분",
+    "cookMinutes": 30,
+    "difficulty": 2,
+    "summary": "간하지 않고 소고기 감칠맛으로만 끓인 맑은 아기 미역국",
+    "ingredients": [
+      {
+        "name": "건미역",
+        "amount": "5g"
+      },
+      {
+        "name": "소고기(양지)",
+        "amount": "60g"
+      },
+      {
+        "name": "참기름",
+        "amount": "5ml"
+      },
+      {
+        "name": "물",
+        "amount": "500ml"
+      }
+    ],
+    "steps": [
+      "건미역은 물에 15분 불린 뒤 여러 번 헹구고 1cm 길이로 잘게 썬다. 길면 삼키기 어려우니 반드시 짧게 자른다.",
+      "소고기는 기름기를 떼고 잘게 썬다.",
+      "냄비에 참기름을 두르고 소고기를 볶다가 핏기가 가시면 미역을 넣어 1~2분 더 볶는다.",
+      "물을 붓고 끓어오르면 약불로 줄여 15~20분 뭉근히 끓인다.",
+      "간장·소금 간 없이 소고기와 미역의 감칠맛으로만 마무리한다."
+    ],
+    "allergens": [
+      "beef"
+    ]
+  },
+  {
+    "slug": "potato-clear-soup",
+    "title": "감자 맑은국",
+    "monthStage": "complete",
+    "category": "국·탕",
+    "mainIngredient": "고구마·감자",
+    "servings": "3회분",
+    "cookMinutes": 20,
+    "difficulty": 1,
+    "summary": "다시마 육수에 감자와 채소를 무르게 끓인 순한 무염 국",
+    "ingredients": [
+      {
+        "name": "감자",
+        "amount": "120g"
+      },
+      {
+        "name": "양파",
+        "amount": "30g"
+      },
+      {
+        "name": "애호박",
+        "amount": "30g"
+      },
+      {
+        "name": "다시마 육수",
+        "amount": "400ml"
+      }
+    ],
+    "steps": [
+      "감자는 5mm 두께로 얇게 나박썰기 하고, 양파와 애호박은 잘게 썬다.",
+      "냄비에 다시마 육수와 감자를 넣고 5분 먼저 끓인다.",
+      "양파와 애호박을 넣고 모든 채소가 숟가락으로 으깨질 만큼 푹 무르도록 7~8분 더 끓인다.",
+      "소금·간장 간은 하지 않고 그대로 한 김 식혀 낸다."
+    ],
+    "allergens": []
+  },
+  {
+    "slug": "mild-chicken-curry-rice",
+    "title": "순한 닭고기 카레라이스",
+    "monthStage": "toddler",
+    "category": "밥",
+    "mainIngredient": "닭고기",
+    "servings": "2회분",
+    "cookMinutes": 30,
+    "difficulty": 2,
+    "summary": "맵지 않은 순한 카레가루와 우유로 부드럽게 끓인 아기 카레",
+    "ingredients": [
+      {
+        "name": "밥",
+        "amount": "200g"
+      },
+      {
+        "name": "닭안심",
+        "amount": "70g"
+      },
+      {
+        "name": "감자",
+        "amount": "60g"
+      },
+      {
+        "name": "당근",
+        "amount": "30g"
+      },
+      {
+        "name": "양파",
+        "amount": "30g"
+      },
+      {
+        "name": "순한맛 카레가루(아기용)",
+        "amount": "12g"
+      },
+      {
+        "name": "물",
+        "amount": "250ml"
+      },
+      {
+        "name": "우유",
+        "amount": "50ml"
+      },
+      {
+        "name": "식용유",
+        "amount": "5ml"
+      }
+    ],
+    "steps": [
+      "닭안심, 감자, 당근, 양파는 아이가 씹기 좋게 1cm 크기로 썬다.",
+      "냄비에 식용유를 두르고 닭고기와 채소를 2~3분 볶는다.",
+      "물을 붓고 감자와 당근이 푹 무를 때까지 10~12분 끓인다.",
+      "불을 약하게 줄이고 순한맛 카레가루를 덩어리 없이 풀어 넣는다. 매운맛·자극적인 카레는 사용하지 않는다.",
+      "우유를 넣고 2~3분 더 끓여 부드럽게 마무리한 뒤 밥에 끼얹어 낸다."
+    ],
+    "allergens": [
+      "chicken",
+      "wheat",
+      "milk"
+    ]
+  },
+  {
+    "slug": "tomato-beef-pasta",
+    "title": "토마토 소고기 파스타",
+    "monthStage": "toddler",
+    "category": "특식",
+    "mainIngredient": "면·파스타",
+    "servings": "2회분",
+    "cookMinutes": 30,
+    "difficulty": 2,
+    "summary": "생토마토를 뭉근히 끓여 만든 순한 소스의 아기 파스타",
+    "ingredients": [
+      {
+        "name": "푸실리(짧은 파스타)",
+        "amount": "80g"
+      },
+      {
+        "name": "다진 소고기",
+        "amount": "60g"
+      },
+      {
+        "name": "토마토",
+        "amount": "200g"
+      },
+      {
+        "name": "양파",
+        "amount": "30g"
+      },
+      {
+        "name": "올리브유",
+        "amount": "5ml"
+      },
+      {
+        "name": "물",
+        "amount": "100ml"
+      }
+    ],
+    "steps": [
+      "토마토는 십자로 칼집을 내어 끓는 물에 데친 뒤 껍질을 벗기고 잘게 다진다.",
+      "파스타는 포장 권장 시간보다 2분 더 삶아 아이가 씹기 쉽게 푹 익힌다.",
+      "팬에 올리브유를 두르고 다진 양파와 소고기를 넣어 고기가 완전히 익을 때까지 볶는다.",
+      "다진 토마토와 물을 넣고 약불에서 8~10분 뭉근히 끓여 순한 소스를 만든다. 소금·후추·매운 양념은 넣지 않는다.",
+      "삶은 파스타를 소스에 버무리고 한 김 식혀 낸다. 면이 길면 짧게 잘라 준다."
+    ],
+    "allergens": [
+      "wheat",
+      "beef",
+      "tomato"
+    ]
+  },
+  {
+    "slug": "mini-veggie-kimbap",
+    "title": "아기 꼬마김밥",
+    "monthStage": "toddler",
+    "category": "밥",
+    "mainIngredient": "곡류",
+    "servings": "2회분",
+    "cookMinutes": 25,
+    "difficulty": 2,
+    "summary": "계란 지단과 채소를 얇게 말아 한입 크기로 썬 아기 김밥",
+    "ingredients": [
+      {
+        "name": "밥",
+        "amount": "200g"
+      },
+      {
+        "name": "김밥용 김",
+        "amount": "4g"
+      },
+      {
+        "name": "계란",
+        "amount": "50g"
+      },
+      {
+        "name": "당근",
+        "amount": "30g"
+      },
+      {
+        "name": "시금치",
+        "amount": "40g"
+      },
+      {
+        "name": "참기름",
+        "amount": "5ml"
+      }
+    ],
+    "steps": [
+      "계란은 완전히 익도록 지단을 부쳐 가늘게 채 썬다. 덜 익은 부분이 없어야 한다.",
+      "당근은 가늘게 채 썰어 기름 없이 볶고, 시금치는 데쳐 물기를 꼭 짠 뒤 잘게 썬다.",
+      "밥에 참기름만 살짝 섞는다. 소금은 넣지 않는다.",
+      "김을 세로로 4등분해 밥과 속재료를 조금씩 올리고 가늘게 만다.",
+      "아이 한입 크기(폭 1.5cm)로 썰어 낸다. 두껍게 말면 삼키기 어려우니 반드시 가늘게 만다."
+    ],
+    "allergens": [
+      "egg"
+    ]
+  },
+  {
+    "slug": "low-salt-beef-bulgogi",
+    "title": "순한 소불고기",
+    "monthStage": "toddler",
+    "category": "반찬",
+    "mainIngredient": "고기",
+    "servings": "3회분",
+    "cookMinutes": 25,
+    "difficulty": 2,
+    "summary": "배즙의 단맛과 저염 간장 소량으로만 간한 순한 아기 불고기",
+    "ingredients": [
+      {
+        "name": "소고기(불고기용)",
+        "amount": "150g"
+      },
+      {
+        "name": "양파",
+        "amount": "40g"
+      },
+      {
+        "name": "배(간 것)",
+        "amount": "40g"
+      },
+      {
+        "name": "저염 간장",
+        "amount": "10ml"
+      },
+      {
+        "name": "참기름",
+        "amount": "5ml"
+      },
+      {
+        "name": "물",
+        "amount": "30ml"
+      }
+    ],
+    "steps": [
+      "소고기는 기름기를 떼고 아이가 씹기 좋게 2~3cm 크기로 잘게 썬다.",
+      "간 배와 저염 간장, 참기름을 섞어 소고기를 10분 재운다. 설탕·후추·마늘 등 자극적인 양념은 넣지 않는다.",
+      "팬에 재운 소고기와 채 썬 양파, 물을 넣고 중약불에서 볶는다.",
+      "고기가 속까지 완전히 익고 양파가 무르면 불을 끄고 한 김 식혀 낸다."
+    ],
+    "allergens": [
+      "beef",
+      "soy",
+      "wheat"
+    ]
+  },
+  {
+    "slug": "cheese-egg-roll",
+    "title": "치즈 계란말이",
+    "monthStage": "toddler",
+    "category": "반찬",
+    "mainIngredient": "계란",
+    "servings": "2회분",
+    "cookMinutes": 15,
+    "difficulty": 2,
+    "summary": "아기치즈를 넣어 소금 없이도 고소한 완숙 계란말이",
+    "ingredients": [
+      {
+        "name": "계란",
+        "amount": "100g"
+      },
+      {
+        "name": "아기치즈",
+        "amount": "18g"
+      },
+      {
+        "name": "당근",
+        "amount": "15g"
+      },
+      {
+        "name": "우유",
+        "amount": "15ml"
+      },
+      {
+        "name": "식용유",
+        "amount": "5ml"
+      }
+    ],
+    "steps": [
+      "당근은 최대한 곱게 다진다.",
+      "볼에 계란을 풀고 우유와 다진 당근을 넣어 고루 섞는다. 소금은 넣지 않는다.",
+      "약불로 달군 팬에 식용유를 얇게 두르고 계란물을 부은 뒤 반쯤 익으면 아기치즈를 올리고 돌돌 만다.",
+      "남은 계란물을 부어 가며 말아 속까지 완전히 익힌다. 반숙 상태로 주지 않는다.",
+      "한 김 식힌 뒤 1.5cm 폭으로 썰어 낸다."
+    ],
+    "allergens": [
+      "egg",
+      "milk"
+    ]
+  },
+  {
+    "slug": "tofu-veggie-steak",
+    "title": "두부 채소 스테이크",
+    "monthStage": "toddler",
+    "category": "반찬",
+    "mainIngredient": "두부·콩",
+    "servings": "3회분",
+    "cookMinutes": 30,
+    "difficulty": 2,
+    "summary": "으깬 두부와 다진 채소를 동글납작하게 구운 담백한 아기 스테이크",
+    "ingredients": [
+      {
+        "name": "두부",
+        "amount": "200g"
+      },
+      {
+        "name": "당근",
+        "amount": "20g"
+      },
+      {
+        "name": "애호박",
+        "amount": "30g"
+      },
+      {
+        "name": "양파",
+        "amount": "20g"
+      },
+      {
+        "name": "계란",
+        "amount": "25g"
+      },
+      {
+        "name": "감자전분",
+        "amount": "15g"
+      },
+      {
+        "name": "식용유",
+        "amount": "8ml"
+      }
+    ],
+    "steps": [
+      "두부는 면포로 물기를 꼭 짜서 곱게 으깬다.",
+      "당근, 애호박, 양파는 곱게 다져 기름 없이 살짝 볶아 수분을 날린다.",
+      "볼에 두부, 볶은 채소, 계란, 감자전분을 넣고 끈기가 생기도록 치댄 뒤 지름 4cm, 두께 1cm로 납작하게 빚는다.",
+      "팬에 식용유를 두르고 약불에서 뚜껑을 덮어 앞뒤로 노릇하게, 속까지 완전히 익도록 굽는다. 소금 간은 하지 않는다."
+    ],
+    "allergens": [
+      "soy",
+      "egg"
+    ]
+  },
+  {
+    "slug": "banana-pancake",
+    "title": "바나나 팬케이크",
+    "monthStage": "toddler",
+    "category": "간식",
+    "mainIngredient": "과일",
+    "servings": "2회분",
+    "cookMinutes": 20,
+    "difficulty": 1,
+    "summary": "설탕 없이 바나나 단맛만으로 부친 폭신한 아기 팬케이크",
+    "ingredients": [
+      {
+        "name": "바나나",
+        "amount": "100g"
+      },
+      {
+        "name": "밀가루(박력분)",
+        "amount": "50g"
+      },
+      {
+        "name": "계란",
+        "amount": "50g"
+      },
+      {
+        "name": "우유",
+        "amount": "50ml"
+      },
+      {
+        "name": "식용유",
+        "amount": "5ml"
+      }
+    ],
+    "steps": [
+      "바나나는 포크로 곱게 으깬다.",
+      "으깬 바나나에 계란과 우유를 넣어 섞고, 밀가루를 체 쳐 넣어 멍울 없이 섞는다. 설탕·시럽은 넣지 않는다.",
+      "약불로 달군 팬에 식용유를 얇게 두르고 반죽을 지름 5cm 크기로 작게 붓는다.",
+      "표면에 기포가 올라오면 뒤집어 속까지 완전히 익힌다.",
+      "한 김 식힌 뒤 아이가 집어 먹기 좋게 4등분해 낸다."
+    ],
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk"
+    ]
+  },
+  {
+    "slug": "sweet-potato-mini-muffin",
+    "title": "고구마 미니 머핀",
+    "monthStage": "toddler",
+    "category": "간식",
+    "mainIngredient": "고구마·감자",
+    "servings": "미니 6개",
+    "cookMinutes": 40,
+    "difficulty": 3,
+    "summary": "찐 고구마의 단맛으로 만든 무설탕 아기 미니 머핀",
+    "ingredients": [
+      {
+        "name": "고구마",
+        "amount": "150g"
+      },
+      {
+        "name": "밀가루(박력분)",
+        "amount": "60g"
+      },
+      {
+        "name": "계란",
+        "amount": "50g"
+      },
+      {
+        "name": "우유",
+        "amount": "40ml"
+      },
+      {
+        "name": "식용유",
+        "amount": "15ml"
+      },
+      {
+        "name": "베이킹파우더",
+        "amount": "2g"
+      }
+    ],
+    "steps": [
+      "고구마는 푹 쪄서 뜨거울 때 곱게 으깨어 식혀 둔다.",
+      "볼에 계란, 우유, 식용유를 넣어 섞고 으깬 고구마를 넣어 고루 푼다.",
+      "밀가루와 베이킹파우더를 체 쳐 넣고 가루가 보이지 않을 정도로만 가볍게 섞는다. 설탕은 넣지 않는다.",
+      "미니 머핀틀에 반죽을 80% 채우고 170도로 예열한 오븐에서 15~18분 굽는다.",
+      "꼬치로 찔러 반죽이 묻어나지 않으면 꺼내고, 완전히 식혀서 준다."
+    ],
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk"
+    ]
+  },
+  {
+    "slug": "baby-hamburg-steak",
+    "title": "아기 함박스테이크",
+    "monthStage": "toddler",
+    "category": "특식",
+    "mainIngredient": "고기",
+    "servings": "3회분",
+    "cookMinutes": 35,
+    "difficulty": 3,
+    "summary": "소고기와 돼지고기를 부드럽게 반죽해 구운 순한 아기 함박",
+    "ingredients": [
+      {
+        "name": "다진 소고기",
+        "amount": "100g"
+      },
+      {
+        "name": "다진 돼지고기",
+        "amount": "50g"
+      },
+      {
+        "name": "양파",
+        "amount": "40g"
+      },
+      {
+        "name": "빵가루",
+        "amount": "15g"
+      },
+      {
+        "name": "우유",
+        "amount": "30ml"
+      },
+      {
+        "name": "계란",
+        "amount": "25g"
+      },
+      {
+        "name": "식용유",
+        "amount": "8ml"
+      }
+    ],
+    "steps": [
+      "양파는 곱게 다져 기름 없이 투명해질 때까지 볶은 뒤 식힌다.",
+      "빵가루는 우유에 5분 불려 둔다.",
+      "볼에 소고기, 돼지고기, 볶은 양파, 불린 빵가루, 계란을 넣고 끈기가 생기도록 치댄다. 소금·후추는 넣지 않는다.",
+      "지름 5cm, 두께 1.5cm로 작게 빚어 가운데를 살짝 눌러 준다.",
+      "약불에서 뚜껑을 덮고 앞뒤로 7~8분씩 구워 속까지 완전히 익힌다. 잘라서 맑은 육즙이 나오는지 확인한 뒤 낸다."
+    ],
+    "allergens": [
+      "beef",
+      "pork",
+      "wheat",
+      "egg",
+      "milk"
+    ]
+  },
+  {
+    "slug": "baby-japchae",
+    "title": "아기 잡채",
+    "monthStage": "toddler",
+    "category": "특식",
+    "mainIngredient": "면·파스타",
+    "servings": "3회분",
+    "cookMinutes": 35,
+    "difficulty": 3,
+    "summary": "짧게 자른 당면과 채소를 저염 간장 소량으로 버무린 순한 잡채",
+    "ingredients": [
+      {
+        "name": "당면",
+        "amount": "60g"
+      },
+      {
+        "name": "소고기",
+        "amount": "60g"
+      },
+      {
+        "name": "시금치",
+        "amount": "50g"
+      },
+      {
+        "name": "당근",
+        "amount": "30g"
+      },
+      {
+        "name": "양파",
+        "amount": "30g"
+      },
+      {
+        "name": "저염 간장",
+        "amount": "8ml"
+      },
+      {
+        "name": "참기름",
+        "amount": "5ml"
+      },
+      {
+        "name": "식용유",
+        "amount": "5ml"
+      }
+    ],
+    "steps": [
+      "당면은 포장 권장 시간보다 길게 푹 삶은 뒤 3~4cm 길이로 짧게 자른다. 길면 삼키기 어려우니 반드시 잘라 준다.",
+      "소고기는 가늘게 채 썰어 식용유에 완전히 익도록 볶는다.",
+      "당근과 양파는 가늘게 채 썰어 무르게 볶고, 시금치는 데쳐 물기를 짠 뒤 잘게 썬다.",
+      "큰 볼에 당면, 고기, 채소를 모두 넣고 저염 간장과 참기름으로 가볍게 버무린다.",
+      "간은 저염 간장 소량으로만 하고 설탕·마늘·후추는 넣지 않는다. 한 김 식혀 낸다."
+    ],
+    "allergens": [
+      "beef",
+      "soy",
+      "wheat"
+    ]
+  }
+]

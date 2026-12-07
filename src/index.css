@@ -1,0 +1,34 @@
+/* 아이밥 베이스 — 리셋 + 앱 셸. 디자인 토큰은 styles/tokens.css */
+/* Pretendard 실탑재 [7/18 위스키 QC: 선언만 있고 미로드 → 전기기 폴백 렌더] — 셀프호스팅(빌드 번들), dynamic subset */
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Pretendard Variable', 'Pretendard', -apple-system, 'Segoe UI', 'Malgun Gothic', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+#root {
+  min-height: 100svh;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+img {
+  max-width: 100%;
+  display: block;
+}

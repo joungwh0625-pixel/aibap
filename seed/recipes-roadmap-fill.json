@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "sweet-rice-porridge", "title": "찹쌀미음", "monthStage": "early", "category": "미음", "mainIngredient": "곡류",
+    "servings": "3회분", "cookMinutes": 20, "difficulty": 1,
+    "summary": "쌀 다음으로 시도하는 부드러운 찹쌀 미음. 쌀보다 점성이 있어 소량으로 시작해요.",
+    "ingredients": [{ "name": "찹쌀가루", "amount": "15g" }, { "name": "쌀가루", "amount": "15g" }, { "name": "물", "amount": "300ml" }],
+    "steps": [
+      "찹쌀가루와 쌀가루를 물에 곱게 풀어 덩어리를 없앱니다.",
+      "냄비에 옮겨 센 불에서 저어 가며 끓입니다.",
+      "끓어오르면 약한 불로 줄여 5분간 더 저어 가며 익힙니다.",
+      "고운 체에 걸러 묽은 농도로 맞춘 뒤 한 김 식혀 먹입니다.",
+      "찹쌀이 처음이라면 한두 숟갈만 먹이고 3일간 반응을 관찰합니다."
+    ], "allergens": []
+  },
+  {
+    "slug": "oatmeal-porridge", "title": "오트밀미음", "monthStage": "early", "category": "미음", "mainIngredient": "곡류",
+    "servings": "3회분", "cookMinutes": 15, "difficulty": 1,
+    "summary": "곱게 간 오트밀로 끓인 초기 미음. 철분과 식이섬유가 풍부한 곡류예요.",
+    "ingredients": [{ "name": "오트밀(압착귀리)", "amount": "20g" }, { "name": "물", "amount": "250ml" }],
+    "steps": [
+      "오트밀을 믹서에 곱게 갈아 가루로 만듭니다.",
+      "물에 오트밀 가루를 풀어 냄비에서 저어 가며 끓입니다.",
+      "끓어오르면 약한 불로 줄여 4~5분 더 익혀 부드럽게 만듭니다.",
+      "고운 체에 걸러 묽게 농도를 맞추고 한 김 식힙니다.",
+      "오트밀이 처음이라면 소량만 먹이고 3일간 반응을 관찰합니다."
+    ], "allergens": []
+  },
+  {
+    "slug": "barley-porridge", "title": "보리미음", "monthStage": "early", "category": "미음", "mainIngredient": "곡류",
+    "servings": "3회분", "cookMinutes": 30, "difficulty": 1,
+    "summary": "푹 불려 끓인 구수한 보리 미음. 곡류 단계의 마지막 재료로 좋아요.",
+    "ingredients": [{ "name": "보리쌀", "amount": "20g" }, { "name": "쌀가루", "amount": "10g" }, { "name": "물", "amount": "300ml" }],
+    "steps": [
+      "보리쌀을 2시간 이상 충분히 불린 뒤 물기를 빼고 곱게 갈아 줍니다.",
+      "간 보리와 쌀가루를 물에 풀어 냄비에서 저어 가며 끓입니다.",
+      "끓어오르면 약한 불로 줄여 7~8분간 푹 익힙니다.",
+      "고운 체에 걸러 껍질 알갱이를 완전히 제거하고 묽게 맞춥니다.",
+      "보리가 처음이라면 소량만 먹이고 3일간 반응을 관찰합니다."
+    ], "allergens": []
+  },
+  {
+    "slug": "bokchoy-rice-porridge", "title": "청경채미음", "monthStage": "early", "category": "미음", "mainIngredient": "채소",
+    "servings": "3회분", "cookMinutes": 20, "difficulty": 1,
+    "summary": "부드러운 잎만 데쳐 넣은 청경채 미음. 이파리 채소 도입 단계 재료예요.",
+    "ingredients": [{ "name": "청경채(잎 부분)", "amount": "15g" }, { "name": "쌀가루", "amount": "20g" }, { "name": "물", "amount": "280ml" }],
+    "steps": [
+      "청경채는 줄기를 떼고 잎 부분만 끓는 물에 30초 데칩니다.",
+      "데친 잎을 물 조금과 함께 믹서에 곱게 갈아 줍니다.",
+      "쌀가루를 물에 풀어 끓이다가 간 청경채를 넣고 약한 불로 4~5분 더 끓입니다.",
+      "고운 체에 걸러 섬유질을 제거하고 묽은 농도로 맞춥니다.",
+      "청경채가 처음이라면 소량만 먹이고 3일간 반응을 관찰합니다."
+    ], "allergens": []
+  },
+  {
+    "slug": "vitamin-rice-porridge", "title": "비타민(다채)미음", "monthStage": "early", "category": "미음", "mainIngredient": "채소",
+    "servings": "3회분", "cookMinutes": 20, "difficulty": 1,
+    "summary": "순한 맛의 비타민(다채) 잎으로 끓인 이파리 채소 미음이에요.",
+    "ingredients": [{ "name": "비타민(다채) 잎", "amount": "15g" }, { "name": "쌀가루", "amount": "20g" }, { "name": "물", "amount": "280ml" }],
+    "steps": [
+      "비타민은 잎 부분만 골라 끓는 물에 30초 데칩니다.",
+      "데친 잎을 물 조금과 함께 곱게 갈아 줍니다.",
+      "쌀가루를 물에 풀어 끓이다가 간 잎을 넣고 약한 불로 4~5분 더 끓입니다.",
+      "고운 체에 걸러 묽은 농도로 맞춘 뒤 한 김 식힙니다.",
+      "비타민이 처음이라면 소량만 먹이고 3일간 반응을 관찰합니다."
+    ], "allergens": []
+  },
+  {
+    "slug": "cabbage-rice-porridge", "title": "양배추미음", "monthStage": "early", "category": "미음", "mainIngredient": "채소",
+    "servings": "3회분", "cookMinutes": 25, "difficulty": 1,
+    "summary": "달큰하고 순한 양배추 미음. 속이 편한 이파리 채소 재료예요.",
+    "ingredients": [{ "name": "양배추(안쪽 잎)", "amount": "20g" }, { "name": "쌀가루", "amount": "20g" }, { "name": "물", "amount": "280ml" }],
+    "steps": [
+      "양배추는 심을 제거하고 부드러운 안쪽 잎만 끓는 물에 1분 데칩니다.",
+      "데친 양배추를 물 조금과 함께 곱게 갈아 줍니다.",
+      "쌀가루를 물에 풀어 끓이다가 간 양배추를 넣고 약한 불로 5분 더 끓입니다.",
+      "고운 체에 걸러 섬유질을 제거하고 묽게 농도를 맞춥니다.",
+      "양배추가 처음이라면 소량만 먹이고 3일간 반응을 관찰합니다."
+    ], "allergens": []
+  },
+  {
+    "slug": "banana-puree", "title": "바나나퓨레", "monthStage": "early", "category": "간식", "mainIngredient": "과일",
+    "servings": "1회분", "cookMinutes": 5, "difficulty": 1,
+    "summary": "잘 익은 바나나를 곱게 으깬 초기 과일 퓨레. 조리 없이 간단해요.",
+    "ingredients": [{ "name": "바나나(잘 익은 것)", "amount": "40g" }, { "name": "끓여 식힌 물", "amount": "15ml" }],
+    "steps": [
+      "바나나는 껍질을 벗기고 양 끝 단단한 부분을 잘라 냅니다.",
+      "고운 체에 내리거나 숟가락 뒷면으로 곱게 으깹니다.",
+      "끓여 식힌 물을 섞어 흘러내릴 정도로 묽게 맞춥니다.",
+      "갈변하기 전에 바로 소량씩 떠먹입니다.",
+      "바나나가 처음이라면 한두 숟갈만 먹이고 3일간 반응을 관찰합니다."
+    ], "allergens": []
+  }
+]

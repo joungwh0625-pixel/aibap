@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# env (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# QA / gate artifacts
+qa/*.png
+qa/*.jpg
+qa/*.log
+qa/shots/
+qa/shots-desk/
+qa/qa-fs/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+qa/shots-entry/
+qa/shots-roadmap/
+qa/shots-meal/
+qa/shots-sheet/
+qa/ingest-inbox/
+qa/icon-inbox/
+qa/banner-inbox/
+
+# QA 화면 캡처 묶음(2026-12-07 저장소를 옮기며 제외. 원본은 받은 압축 파일에 있다)
+qa/shots-*/

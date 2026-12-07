@@ -1,0 +1,25 @@
+// GH 픽스 검증 — 상세 히어로 실사진 + 이미지 배너 인디케이터 대비 (위스키 실데이터)
+const { chromium, devices } = require('playwright')
+const fs = require('fs')
+const BASE = process.env.BASE || 'http://localhost:5180'
+const OUT = 'qa/shots-ghfix'; fs.mkdirSync(OUT, { recursive: true })
+;(async () => {
+  const errs = []
+  const b = await chromium.launch({ channel: 'chrome' })
+  const d = await b.newContext({ viewport: { width: 1280, height: 900 } })
+  const p = await d.newPage()
+  p.on('console', (m) => { if (m.type() === 'error') errs.push(m.text()) })
+  p.on('pageerror', (e) => errs.push('PE: ' + e.message))
+  await p.goto(BASE + '/recipe/recipe-mrne1wtg', { waitUntil: 'networkidle' }); await p.waitForTimeout(1500)
+  await p.screenshot({ path: `${OUT}/detail-hero.png` })
+  await p.goto(BASE + '/', { waitUntil: 'networkidle' }); await p.waitForTimeout(1200)
+  await p.screenshot({ path: `${OUT}/home-banner.png`, clip: { x: 0, y: 60, width: 1280, height: 280 } })
+  // 모바일 상세도
+  const m = await b.newContext({ ...devices['iPhone 13'] })
+  const mp = await m.newPage()
+  mp.on('console', (x) => { if (x.type() === 'error') errs.push('M: ' + x.text()) })
+  await mp.goto(BASE + '/recipe/recipe-mrne1wtg', { waitUntil: 'networkidle' }); await mp.waitForTimeout(1200)
+  await mp.screenshot({ path: `${OUT}/detail-mobile.png` })
+  console.log('errors:', errs.length)
+  await b.close()
+})().catch((e) => { console.error(e); process.exit(1) })
